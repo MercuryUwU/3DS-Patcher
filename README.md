@@ -1,0 +1,43 @@
+# Mercury 3DS patch list — saved for GitHub later
+Updated 2026-12-20. Do NOT send to 3DS until Mercury says send. No ROMs/game assets/translation romfs in GitHub.
+
+## Ready staged (~/workspace/3ds-patches/patches/<titleID>/)
+- Yo-kai Watch 1 USA 0004000000167700 — 60 cheat, experimental glitches
+- Yo-kai Watch 2 Psychic Specters USA 00040000001B2700 — 60 cheat
+- Yo-kai Blasters Red USA 00040000001CEB00 v2.4 — 60 cheat
+- Yo-kai Blasters White USA 00040000001CEF00 v2.4 — 60 cheat
+- Yo-kai Watch 3 USA 00040000001D6700 v1.2 — 60 cheat
+- Mario & Luigi Paper Jam USA 0004000000132700 — world/menus 60, battles 30
+- Super Mario 3D Land USA 0004000000054000 — code.ips Rev1 only, untested, may need exheader
+- Metal Gear Solid Snake Eater 3D USA 0004000000081E00 / EUR 0004000000082400 — 30 code practical, True60 unstable; region/version TBC
+- Fire Emblem Awakening USA 00040000000A0500 v1.0 — True60 code.ips, test-first
+- Fire Emblem Fates Special Edition USA ONLY 0004000000179800 v1.0 — True60 code.ips; edition TBC, no Birthright/Conquest standalone
+- Fire Emblem Echoes USA 00040000001B4000 v1.1 — True60 code.ips
+- Majora's Mask 3D USA 0004000000125500 — Project Restoration QoL v100/v110/v101, still 30 FPS
+- Yo-kai Busters 2 English v2.1.0 + plugin — staged locally only, NOT for GitHub romfs; Sword 00040000001C9400 / Magnum 00040000001C9C00 TBC, game v1.5
+
+## Experimental staged
+- Pokemon Alpha Sapphire 000400000011C500 v1.4 — Sango plugin, 60 not auto-on
+- DQM Terry's Wonderland JP 0004000000074600 — code = faster game, not true 60
+- Paper Mario Sticker Star / Dream Team — templates only, need Mercury code.bin dump
+
+## Already 60, no patch
+Poochy Yoshi, Kirby Triple Deluxe, Kirby Planet Robobot, NSMB2 Gold, WarioWare Gold, Naruto Powerful Shippuden, Adventure Time Hey Ice King, 3D Sonic 1, 3D Sonic 2, Mario Kart 7, Mario & Luigi Superstar Saga, Link Between Worlds, Tri Force Heroes, Smash, Sonic Lost World
+
+## No safe patch / double-speed skip
+Captain Toad, Kirby Extra Epic Yarn, Sonic Generations/Boom, Puzzle & Dragons Z+Mario (double-speed), Hyrule Warriors (double-speed), DQ7, DQM Joker 3, DQM2, 7th Dragon III, FF Explorers, Ocarina 3D, Dream Team, Paper Mario Sticker Star, Bravely Second (code unverified, region/version TBC), Pokemon Mystery Dungeon Gates to Infinity (Citra-only faster-game code), Pokemon Super Mystery Dungeon (no code found)
+
+## Batch checked 2026-12-20 night — no safe ready patch
+- Medarot 9 Kuwagata JP 0004000000174F00 — no 60 code; fan English exists, version TBC
+- Tales of the Abyss — online code double-speed, skip; Clock+L2
+- Project X Zone 1+2 — no verified 60 code; Clock+L2
+- Digimon World ReDigitize Decode JP 00040000000AFC00 — buggy 60 cheat mentioned, code unverified; English fan translation exists
+- Mario & Luigi Bowser's Inside Story USA 00040000001D1400 — real 60 IPS for update v1.2 but Dimble Woods bug, experimental only, not staged
+- Pokemon Mystery Dungeon Gates to Infinity USA 00040000000BA800 / EUR 00040000000BA900 — native 30, code Citra-only + game runs faster, not true 60, does not work on console; README note only
+- Pokemon Super Mystery Dungeon USA 0004000000174600 / EUR 0004000000174400 — native 30, no verified 60 code found; README note only
+
+## Pending confirm
+FE Fates edition, Metal Gear region, Busters 2 Sword/Magnum — Mercury to confirm
+
+## Deleted / do not reinstall
+Luigi's Mansion + Kingdom Hearts patch folders deleted from SD 2026-12-20. No Kid Icarus (Mercury doesn't have it).

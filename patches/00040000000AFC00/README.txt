@@ -1,0 +1,1 @@
+Digimon World Re:Digitize Decode (JP only) - native ~30 assumed, not firmly verified. Hazerou 1.0 60 cheat mentioned on GBAtemp p28 with bugs, exact code not retrieved, no 1.1 update found - do not stage guess. English: Operation Decoded full fan translation patch v1.0 (2020-12-31), xdelta vs clean dump; Re-Decode CTRPF plugin supports v1.0 + translation.

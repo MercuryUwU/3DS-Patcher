@@ -1,0 +1,5 @@
+[60 FPS v1.0/v1.1 ENG-patched - EXPERIMENTAL, game may run faster]
+08063B8C 00000001
+
+[30 FPS]
+08063B8C 00000002

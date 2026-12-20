@@ -1,0 +1,1 @@
+Project X Zone 2 USA (EUR 0004000000162000, JPN 000400000014FB00) - framerate stable per reviews, exact native cap not firmly verified (30 in emulator reports, 60 in video titles). No verified 60 FPS code found. Clock+L2. Update v1.1/v1.2 exists.
