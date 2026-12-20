@@ -182,3 +182,13 @@ FE Fates edition, Metal Gear region, Busters 2 Sword/Magnum — Mercury to confi
 
 ## Deleted / do not reinstall
 Luigi's Mansion + Kingdom Hearts patch folders deleted from SD 2026-12-20. No Kid Icarus (Mercury doesn't have it).
+
+## All checked games — FPS patcher list
+
+### Already 60 FPS, no patch needed
+Poochy & Yoshi's Woolly World, Kirby Triple Deluxe, Kirby Planet Robobot, New Super Mario Bros. 2 Gold, WarioWare Gold, Naruto Powerful Shippuden, Adventure Time Hey Ice King, 3D Sonic 1, 3D Sonic 2, Mario Kart 7, Mario & Luigi Superstar Saga, Zelda A Link Between Worlds, Zelda Tri Force Heroes, Smash 3DS, Sonic Lost World
+
+### No safe FPS patch yet
+Captain Toad Treasure Tracker, Kirby Extra Epic Yarn, Sonic Generations, Sonic Boom, Dragon Quest VII, Dragon Quest Monsters Joker 3, Dragon Quest Monsters 2, 7th Dragon III, Final Fantasy Explorers, Hyrule Warriors Legends, Puzzle & Dragons Z + Mario, Ocarina of Time 3D, Mario & Luigi Dream Team, Paper Mario Sticker Star, Bravely Second, Tales of the Abyss, Project X Zone 1, Project X Zone 2, Digimon World ReDigitize Decode, Medarot 9, Pokemon Mystery Dungeon Gates to Infinity, Pokemon Super Mystery Dungeon, Mario & Luigi Bowser's Inside Story
+
+Use Luma Clock+L2 for these. Double-speed codes are not true 60 FPS and are not included.
