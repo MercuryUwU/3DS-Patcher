@@ -1,3 +1,144 @@
+# 3DS Patcher
+
+Mercury 3DS FPS/QoL patches. One repo, every game alone section. Back up saves, match region/version. No ROMs/game assets.
+
+## Yo-kai Watch 1 USA
+Folder: [`patches/0004000000167700/`](patches/0004000000167700/)
+Install: `SD:/luma/titles/0004000000167700/`
+60 FPS cheat, experimental glitches
+
+## Yo-kai Watch 2: Psychic Specters USA
+Folder: [`patches/00040000001B2700/`](patches/00040000001B2700/)
+Install: `SD:/luma/titles/00040000001B2700/`
+60 FPS cheat
+
+## Yo-kai Watch Blasters: Red Cat Corps USA v2.4
+Folder: [`patches/00040000001CEB00/`](patches/00040000001CEB00/)
+Install: `SD:/luma/titles/00040000001CEB00/`
+60 FPS cheat
+
+## Yo-kai Watch Blasters: White Dog Squad USA v2.4
+Folder: [`patches/00040000001CEF00/`](patches/00040000001CEF00/)
+Install: `SD:/luma/titles/00040000001CEF00/`
+60 FPS cheat
+
+## Yo-kai Watch 3 USA v1.2
+Folder: [`patches/00040000001D6700/`](patches/00040000001D6700/)
+Install: `SD:/luma/titles/00040000001D6700/`
+60 FPS cheat
+
+## Mario & Luigi: Paper Jam USA
+Folder: [`patches/0004000000132700/`](patches/0004000000132700/)
+Install: `SD:/luma/titles/0004000000132700/`
+World/menus 60 FPS, battles 30 FPS
+
+## Super Mario 3D Land USA Rev 1
+Folder: [`patches/0004000000054000/`](patches/0004000000054000/)
+Install: `SD:/luma/titles/0004000000054000/`
+code.ips, untested, may need exheader
+
+## Metal Gear Solid: Snake Eater 3D USA
+Folder: [`patches/0004000000081E00/`](patches/0004000000081E00/)
+Install: `SD:/luma/titles/0004000000081E00/`
+30 FPS code practical, True60 unstable
+
+## Metal Gear Solid: Snake Eater 3D EUR
+Folder: [`patches/0004000000082400/`](patches/0004000000082400/)
+Install: `SD:/luma/titles/0004000000082400/`
+30 FPS code practical, True60 unstable
+
+## Fire Emblem Awakening USA v1.0
+Folder: [`patches/00040000000A0500/`](patches/00040000000A0500/)
+Install: `SD:/luma/titles/00040000000A0500/`
+True60 code.ips, test-first
+
+## Fire Emblem Fates Special Edition USA v1.0
+Folder: [`patches/0004000000179800/`](patches/0004000000179800/)
+Install: `SD:/luma/titles/0004000000179800/`
+True60 code.ips, Special Edition only
+
+## Fire Emblem Echoes USA v1.1
+Folder: [`patches/00040000001B4000/`](patches/00040000001B4000/)
+Install: `SD:/luma/titles/00040000001B4000/`
+True60 code.ips
+
+## The Legend of Zelda: Majora's Mask 3D USA
+Folder: [`patches/0004000000125500/`](patches/0004000000125500/)
+Install: `SD:/luma/titles/0004000000125500/`
+Project Restoration QoL, still 30 FPS
+
+## Pokemon Alpha Sapphire v1.4
+Folder: [`patches/000400000011C500/`](patches/000400000011C500/)
+Install: `SD:/luma/titles/000400000011C500/`
+Experimental Sango plugin, 60 not auto-on
+
+## Dragon Quest Monsters: Terry's Wonderland 3D JP
+Folder: [`patches/0004000000074600/`](patches/0004000000074600/)
+Install: `SD:/luma/titles/0004000000074600/`
+Experimental, faster game not true 60
+
+## Paper Mario: Sticker Star USA
+Folder: [`patches/00040000000A5E00/`](patches/00040000000A5E00/)
+Install: `SD:/luma/titles/00040000000A5E00/`
+No safe patch yet, template only
+
+## Mario & Luigi: Dream Team USA
+Folder: [`patches/00040000000D5A00/`](patches/00040000000D5A00/)
+Install: `SD:/luma/titles/00040000000D5A00/`
+No safe patch yet, template only
+
+## The Legend of Zelda: Ocarina of Time 3D USA
+Folder: [`patches/0004000000033500/`](patches/0004000000033500/)
+Install: `SD:/luma/titles/0004000000033500/`
+No safe 60 patch, Clock+L2
+
+## Tales of the Abyss USA
+Folder: [`patches/0004000000061300/`](patches/0004000000061300/)
+Install: `SD:/luma/titles/0004000000061300/`
+No safe patch, online code double-speed
+
+## Digimon World Re:Digitize Decode JP
+Folder: [`patches/00040000000AFC00/`](patches/00040000000AFC00/)
+Install: `SD:/luma/titles/00040000000AFC00/`
+No verified safe patch
+
+## Pokemon Mystery Dungeon: Gates to Infinity USA
+Folder: [`patches/00040000000BA800/`](patches/00040000000BA800/)
+Install: `SD:/luma/titles/00040000000BA800/`
+No safe console patch
+
+## Project X Zone USA
+Folder: [`patches/00040000000C6400/`](patches/00040000000C6400/)
+Install: `SD:/luma/titles/00040000000C6400/`
+No verified 60 patch
+
+## Project X Zone 2 USA
+Folder: [`patches/0004000000160C00/`](patches/0004000000160C00/)
+Install: `SD:/luma/titles/0004000000160C00/`
+No verified 60 patch
+
+## Pokemon Super Mystery Dungeon USA
+Folder: [`patches/0004000000174600/`](patches/0004000000174600/)
+Install: `SD:/luma/titles/0004000000174600/`
+No verified 60 patch
+
+## Medarot 9 Kuwagata JP
+Folder: [`patches/0004000000174F00/`](patches/0004000000174F00/)
+Install: `SD:/luma/titles/0004000000174F00/`
+No 60 code found
+
+## Bravely Second USA
+Folder: [`patches/000400000017BA00/`](patches/000400000017BA00/)
+Install: `SD:/luma/titles/000400000017BA00/`
+60 code unverified
+
+## Mario & Luigi: Bowser's Inside Story USA
+Folder: [`patches/00040000001D1400/`](patches/00040000001D1400/)
+Install: `SD:/luma/titles/00040000001D1400/`
+Experimental 60 IPS, Dimble Woods bug, not staged
+
+## Notes
+
 # Mercury 3DS patch list — saved for GitHub later
 Updated 2026-12-20. Do NOT send to 3DS until Mercury says send. No ROMs/game assets/translation romfs in GitHub.
 
