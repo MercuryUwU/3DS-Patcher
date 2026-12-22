@@ -5,7 +5,7 @@ Mercury 3DS 60 FPS patches for USA games on their last update. 60 FPS turns on b
 ## Install
 Back up your saves first.
 
-**With the installer app (easiest).** Get `usa-auto60-installer.3dsx` onto the 3DS in one of two ways, then press A in the app:
+**With the installer app (easiest).** Get [`usa-auto60-installer.3dsx`](usa-auto60-installer.3dsx) onto the 3DS in one of two ways, then press A in the app:
 - Copy it to the `3ds` folder on your SD card and open it from the Homebrew Launcher.
 - Or open the Homebrew Launcher, press Y, and run `3dslink usa-auto60-installer.3dsx` on a computer on the same Wi-Fi.
 
