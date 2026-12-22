@@ -1,0 +1,14 @@
+# Project X Zone
+
+Title ID: `00040000000C6400`
+
+**What to expect:** Should be normal speed (`code.ips`).
+
+## Install
+1. Back up your save.
+2. [Download Project-X-Zone.zip](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Project-X-Zone/Project-X-Zone.zip) and unzip it.
+3. Copy the `luma/` folder to the root of your SD card. Choose merge and replace.
+4. Hold Select while turning the 3DS on and turn on **Enable game patching**.
+5. New 3DS only: in Rosalina > New 3DS menu, turn on **Clock + L2**.
+
+If the game crashes, delete `luma/titles/00040000000C6400/code.ips` from the SD card. Your save stays.

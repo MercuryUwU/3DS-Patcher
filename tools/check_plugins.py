@@ -36,7 +36,7 @@ def check(path):
 
 
 def main():
-    plugins = sorted(ROOT.glob("**/luma/plugins/*/plugin.3gx"))
+    plugins = sorted(ROOT.glob("games/*/luma/plugins/*/plugin.3gx"))
     failed = 0
     for path in plugins:
         name, errors = check(path)

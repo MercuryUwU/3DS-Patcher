@@ -167,10 +167,13 @@ endif
 all: patches $(BUILD) $(GFXBUILD) $(DEPSDIR) $(ROMFS_T3XFILES) $(T3XHFILES)
 	@$(MAKE) --no-print-directory -C $(BUILD) -f $(CURDIR)/Makefile
 
-# the app carries a copy of the patches in ../luma
+# the app carries the patch of every game listed in romfs/games.txt
 patches:
-	@rm -rf $(ROMFS)/luma
-	@cp -r ../luma $(ROMFS)/luma
+	@cut -d'|' -f1 $(ROMFS)/games.txt | while read id; do \
+		dir=$$(ls -d ../games/*/luma/*/$$id) || exit 1; \
+		kind=$$(basename $$(dirname $$dir)); \
+		mkdir -p $(ROMFS)/luma/$$kind && cp -r $$dir $(ROMFS)/luma/$$kind/ || exit 1; \
+	done
 
 $(BUILD):
 	@mkdir -p $@
