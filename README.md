@@ -41,8 +41,14 @@ Experimental (spare save):
 ## Cheat-needed 60
 - Yo-kai Busters 2 Sword English v1.5: enable 60 cheat in Rosalina. English modloader + auto60 cannot both load.
 
-## No code
-Sims 3, Captain Toad, Sonic Generations/Boom, DQ VII, Joker 3, 7th Dragon III, Project X Zone 1+2, Dream Team, Sticker Star, Mystery Dungeon x2, Digimon Decode 60, Medarot 9 60, Chibi-Robo, Dinosaurs, FE Awakening/Fates/Echoes. Clock+L2, needs code.bin dump to make.
-
 ## Warnings
-Back up saves. Experimental = spare save first. Crash = delete that game's `luma/plugins/<titleID>/` folder. No ROMs, no translation romfs, no dumps in this repo. Cheat fallback files: `patches/<titleID>/cheats.txt`.
+- **Back up your save first** (Checkpoint) before testing any patch. If something breaks, you can restore it.
+- **Experimental = not fully tested.** Test on a spare save first, one game at a time. It may crash, glitch, or do nothing.
+- **Crash or game won't open?** Delete that game's `luma/plugins/<titleID>/` folder from the SD card, then launch again. The game itself is fine — only the patch is removed.
+- **Region and version must match.** These patches are for USA last updated games (Japanese-exclusive games: English-patched, 0 update). Wrong region/version = patch does nothing or crashes.
+- **Never install the Japanese update** on Terry / Dragon Quest Monsters 2 English copies. It overwrites the English and breaks the patch.
+- **Double-speed / faster-game patches are not true 60 FPS.** The whole game runs fast. They are marked in the list above.
+- **Busters 2:** English modloader and auto-60 plugin cannot both load (one plugin per game). English on = enable the 60 cheat yourself. Auto-60 on = no English.
+- Turn on **Clock+L2** (Rosalina) for best speed. Some games still drop frames — 60 FPS patch does not make a slow game perfect.
+- No ROMs, no translation romfs, no dumps in this repo. Patch files only.
+- Cheat fallback files (if a plugin does not work): `patches/<titleID>/cheats.txt` — copy to `luma/titles/<titleID>/cheats.txt` and enable in Rosalina > Cheats.
