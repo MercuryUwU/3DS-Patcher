@@ -1,0 +1,5 @@
+[EXPERIMENTAL 60FPS v1.6.0 JPN - game x2 speed, unstable]
+080662E8 00000000
+{Character moves x2. Battle 42-60, menu 100. Codes by @NanashiFinal13 via Reshiban}
+[30FPS v1.6.0 JPN]
+080662E8 00000001

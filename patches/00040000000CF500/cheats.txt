@@ -1,0 +1,6 @@
+[60FPS v1.0 base no-update - EXPERIMENTAL speed-up, game runs faster, spare save]
+080D82CC 00000001
+{Reshiban DB @blizzardy. Mercury base game, no update installed.}
+
+[Default 30FPS v1.0 base]
+080D82CC 00000002

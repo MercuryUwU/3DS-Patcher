@@ -1,0 +1,7 @@
+[60FPS (Hold B button for 30FPS) EXPERIMENTAL]
+D3000000 00000000
+204BECC0 00000001
+DD000000 00000002
+204BECC0 00000002
+D0000000 00000000
+{Game runs normal except cinematics fast, coins disappear faster. Hold B in cinematics. Codes by @NanashiFinal13, Reshiban DB USA.}
