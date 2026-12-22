@@ -1,49 +1,81 @@
 # 3DS Patcher
 
-Mercury 3DS 60 FPS patches. USA last updated, Japanese-exclusive English-patched + 0 update.
+Mercury 3DS 60 FPS patches for USA games on their last update. 60 FPS turns on by itself when the game starts: no cheat menu, no FPS counter.
 
 ## Install
-1. Copy `luma/` to SD root, merge/replace.
-2. Rosalina: Plugin Loader **Enabled**, Clock+L2 on.
-3. Auto games: just launch, no cheat enable, no FPS counter.
-4. Cheat-needed game: Rosalina > Cheats > enable 60 FPS.
+Back up your saves first.
 
-## Auto 60 (25)
-Strict-safe:
-- Pokemon Alpha Sapphire v1.4 `000400000011C500`
-- Yo-kai Blasters White v2.4 `00040000001CEF00`
+**One game.** Click **Download** next to the game in the tables below, unzip it, and copy the `luma/` folder to the root of your SD card. Choose merge and replace. Each game's folder has its own steps.
 
-Experimental (spare save):
-- Yo-kai Blasters Red `00040000001CEB00`
-- Yo-kai Watch 1 v1.2 `0004000000167700`
-- Yo-kai Watch 2 Psychic `00040000001B2700`
-- Yo-kai Watch 3 `00040000001D6700` (code v1.2, final v1.3 untested)
-- Mario & Luigi Paper Jam `0004000000132700` (world 60, battles 30)
-- Metal Gear Solid v1.1 `0004000000081E00` (unstable)
-- Bravely Second `000400000017BA00`
-- Tales of the Abyss `0004000000061300` (double-speed)
-- Terry Wonderland ENG `0004000000074600` (speed-up, never JPN update)
-- Dragon Quest Monsters 2 ENG `00040000000CF500` (speed-up)
-- Final Fantasy Explorers `000400000016ED00` (faster game)
-- Puzzle & Dragons Z+Mario `0004000000137700` (version unstated)
-- Bowser's Inside Story v1.2 `00040000001D1400` (delayed apply)
-- Dragon Quest VIII `000400000018F100` (faster game)
-- Majora's Mask v1.1 `0004000000125500` (delayed)
-- Ocarina of Time `0004000000033500` (delayed, softlock risk)
-- Hyrule Warriors JPN `000400000017D500` (x2 unstable)
-- Sonic Lost World `00040000000C8C00` (double-speed)
-- NSMB2 Gold `0004000000137E00` (already 60, redundant)
-- Mario 3D Land `0004000000054000` (faster game)
-- Kingdom Hearts 3D `000400000008D300` (hold R = 30)
-- Luigi's Mansion remake `00040000001D1900` (hold B = 30)
-- Yo-kai Busters 2 Sword `00040000001C9400` (auto60 optional, no English then)
+**All 25 USA games at once.** Get [`usa-auto60-installer.3dsx`](usa-auto60-installer.3dsx) onto the 3DS in one of two ways, then press A in the app:
+- Copy it to the `3ds` folder on your SD card and open it from the Homebrew Launcher.
+- Or open the Homebrew Launcher, press Y, and run `3dslink usa-auto60-installer.3dsx` on a computer on the same Wi-Fi.
 
-## Cheat-needed 60
-- Yo-kai Busters 2 Sword English v1.5: enable 60 cheat in Rosalina. English modloader + auto60 cannot both load.
+The app copies every patch, moves old patches for those games to `/3ds/usa60-backup`, turns the Plugin Loader on, and tells you if a downloaded game is missing the update its patch needs.
 
-## Warnings
-- **Save backup first.** Before you test a patch, back up your save. If something goes wrong, you can get your save back.
-- **Experimental = not fully tested.** Test it first on a spare save, not your main save. It can crash or have bugs.
-- **Game crashes?** Delete that game's folder: `luma/plugins/<titleID>/` on your SD card. Then the game is normal again. Only the patch is gone, your game and save stay.
-- **This repo has patch files only.** No ROMs. No translation files. No game dumps.
-- **Auto patch does not work?** Use the cheat file by hand: copy `patches/<titleID>/cheats.txt` to `luma/titles/<titleID>/cheats.txt` on your SD card, then in the game open Rosalina > Cheats and turn on 60 FPS.
+**Always.**
+- In Rosalina (L + Down + Select), set **Plugin Loader** to **Enabled**. The installer app does this for you.
+- Each folder in `luma/plugins/` must hold only one `.3gx` file. Luma loads the first one it finds.
+- Hold Select while turning the 3DS on and turn on **Enable game patching**. Sonic Generations and Project X Zone need it.
+- New 3DS only: in Rosalina > New 3DS menu, turn on **Clock + L2**. Without it most of these games cannot reach 60.
+
+**Did it work?** The screen flashes for a moment when a plugin loads. Then press Select in the game: a menu named "Auto 60 FPS" opens. If it opens but the game is still at 30, your game version does not match the patch.
+
+**Game crashes?** Delete that game's folder in `luma/plugins/` or `luma/titles/`. The game goes back to normal and your save stays.
+
+## What to expect
+No patch can make the 3DS faster. A heavy game still drops below 60 in busy scenes. None of these builds has been tested on a console yet.
+
+"Fast" means the game itself also runs faster, up to double speed, because its timing is tied to the frame rate.
+
+| Game | Title ID | What to expect | Download |
+|---|---|---|---|
+| [Pokemon Alpha Sapphire v1.4](games/Pokemon-Alpha-Sapphire/) | `000400000011C500` | Normal speed | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Pokemon-Alpha-Sapphire/Pokemon-Alpha-Sapphire.zip) |
+| [Yo-kai Watch Blasters White v2.4](games/Yo-kai-Watch-Blasters-White/) | `00040000001CEF00` | Normal speed | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Yo-kai-Watch-Blasters-White/Yo-kai-Watch-Blasters-White.zip) |
+| [Yo-kai Watch Blasters Red v2.4](games/Yo-kai-Watch-Blasters-Red/) | `00040000001CEB00` | Normal speed | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Yo-kai-Watch-Blasters-Red/Yo-kai-Watch-Blasters-Red.zip) |
+| [Yo-kai Watch 1 v1.2](games/Yo-kai-Watch-1/) | `0004000000167700` | Some glitches or tearing | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Yo-kai-Watch-1/Yo-kai-Watch-1.zip) |
+| [Yo-kai Watch 2 Psychic Specters](games/Yo-kai-Watch-2-Psychic-Specters/) | `00040000001B2700` | Speed not confirmed | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Yo-kai-Watch-2-Psychic-Specters/Yo-kai-Watch-2-Psychic-Specters.zip) |
+| [Yo-kai Watch 3](games/Yo-kai-Watch-3/) | `00040000001D6700` | Code made for v1.2, not checked on v1.3 | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Yo-kai-Watch-3/Yo-kai-Watch-3.zip) |
+| [Mario & Luigi Paper Jam](games/Mario-Luigi-Paper-Jam/) | `0004000000132700` | World 60, battles stay 30 | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Mario-Luigi-Paper-Jam/Mario-Luigi-Paper-Jam.zip) |
+| [Bowser's Inside Story v1.2](games/Bowsers-Inside-Story/) | `00040000001D1400` | Normal speed, starts after about 10 seconds. Can block a path in Dimble Woods | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Bowsers-Inside-Story/Bowsers-Inside-Story.zip) |
+| [Kingdom Hearts 3D](games/Kingdom-Hearts-3D/) | `000400000008D300` | Normal speed. Hold R for 30 | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Kingdom-Hearts-3D/Kingdom-Hearts-3D.zip) |
+| [Luigi's Mansion](games/Luigis-Mansion/) | `00040000001D1900` | Normal speed, fast cutscenes. Hold B for 30 | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Luigis-Mansion/Luigis-Mansion.zip) |
+| [Bravely Second](games/Bravely-Second/) | `000400000017BA00` | Speed not confirmed, crashes reported | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Bravely-Second/Bravely-Second.zip) |
+| [Puzzle & Dragons Z + Mario](games/Puzzle-Dragons-Z-Mario/) | `0004000000137700` | Dungeons normal, overworld fast | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Puzzle-Dragons-Z-Mario/Puzzle-Dragons-Z-Mario.zip) |
+| [Fire Emblem Echoes v1.1](games/Fire-Emblem-Echoes/) | `00040000001B4000` | About 45 in dungeons, 50 to 55 in battle. Hold R for 30 | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Fire-Emblem-Echoes/Fire-Emblem-Echoes.zip) |
+| [Fire Emblem Awakening](games/Fire-Emblem-Awakening/) | `00040000000A0500` | Fast, 55 to 60 with drops to 42. Hold R for 30 | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Fire-Emblem-Awakening/Fire-Emblem-Awakening.zip) |
+| [Fire Emblem Fates Special Edition](games/Fire-Emblem-Fates-Special-Edition/) | `0004000000179800` | Fast, 55 to 60. Hold R for 30 | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Fire-Emblem-Fates-Special-Edition/Fire-Emblem-Fates-Special-Edition.zip) |
+| [Metal Gear Solid 3D v1.1](games/Metal-Gear-Solid-3D/) | `0004000000081E00` | Too heavy for 60: slows down | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Metal-Gear-Solid-3D/Metal-Gear-Solid-3D.zip) |
+| [Majora's Mask 3D v1.1](games/Majoras-Mask-3D/) | `0004000000125500` | Double speed, often drops to 30. Starts after about 10 seconds | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Majoras-Mask-3D/Majoras-Mask-3D.zip) |
+| [Dragon Quest VIII v1.0](games/Dragon-Quest-VIII/) | `000400000018F100` | Fast, about 45 to 50 | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Dragon-Quest-VIII/Dragon-Quest-VIII.zip) |
+| [Final Fantasy Explorers](games/Final-Fantasy-Explorers/) | `000400000016ED00` | Fast, does not always work | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Final-Fantasy-Explorers/Final-Fantasy-Explorers.zip) |
+| [Tales of the Abyss](games/Tales-of-the-Abyss/) | `0004000000061300` | Double speed | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Tales-of-the-Abyss/Tales-of-the-Abyss.zip) |
+| [Sonic Lost World](games/Sonic-Lost-World/) | `00040000000C8C00` | Double speed | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Sonic-Lost-World/Sonic-Lost-World.zip) |
+| [Super Mario 3D Land](games/Super-Mario-3D-Land/) | `0004000000054000` | Fast | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Super-Mario-3D-Land/Super-Mario-3D-Land.zip) |
+| [Pokemon Mystery Dungeon Gates](games/Pokemon-Mystery-Dungeon-Gates/) | `00040000000BA800` | May do nothing: the code was only seen working on an emulator | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Pokemon-Mystery-Dungeon-Gates/Pokemon-Mystery-Dungeon-Gates.zip) |
+| [Sonic Generations](games/Sonic-Generations/) | `0004000000062300` | Should be normal speed (`code.ips`) | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Sonic-Generations/Sonic-Generations.zip) |
+| [Project X Zone](games/Project-X-Zone/) | `00040000000C6400` | Should be normal speed (`code.ips`) | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Project-X-Zone/Project-X-Zone.zip) |
+
+New Super Mario Bros. 2 Gold already runs at 60, so it has no patch. If you have the old one, delete `luma/plugins/0004000000137E00/`.
+
+## Optional games
+The installer app leaves these out. Ocarina of Time is risky, and the rest were only sold in Japan.
+
+| Game | Title ID | What to expect | Download |
+|---|---|---|---|
+| [Ocarina of Time 3D](games/Ocarina-of-Time-3D/) | `0004000000033500` | Risky. The code's region is not known. It can freeze the game or damage a save. Starts after about 10 seconds | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Ocarina-of-Time-3D/Ocarina-of-Time-3D.zip) |
+| [Dragon Quest Monsters Terry's Wonderland (English, v1.1)](games/Dragon-Quest-Monsters-Terrys-Wonderland/) | `0004000000074600` | Fast | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Dragon-Quest-Monsters-Terrys-Wonderland/Dragon-Quest-Monsters-Terrys-Wonderland.zip) |
+| [Dragon Quest Monsters 2 (English, v1.0)](games/Dragon-Quest-Monsters-2/) | `00040000000CF500` | Fast | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Dragon-Quest-Monsters-2/Dragon-Quest-Monsters-2.zip) |
+| [Hyrule Warriors Legends v1.6 (Japanese copy)](games/Hyrule-Warriors-Legends/) | `000400000017D500` | Double speed, unstable | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Hyrule-Warriors-Legends/Hyrule-Warriors-Legends.zip) |
+| [Yo-kai Watch Busters 2 Sword v1.5](games/Yo-kai-Watch-Busters-2-Sword/) | `00040000001C9400` | Replaces the English mod loader, so the game goes back to Japanese. To keep English, use the cheat file in `patches/00040000001C9400/` instead | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Yo-kai-Watch-Busters-2-Sword/Yo-kai-Watch-Busters-2-Sword.zip) |
+
+## No 60 FPS code found
+Captain Toad, The Sims 3, Paper Mario Sticker Star, Chibi-Robo Zip Lash, Project X Zone 2, Dragon Quest VII, 7th Dragon III, Mario & Luigi Dream Team, Pokemon Super Mystery Dungeon. Making one needs the game's own `code.bin`.
+
+## Notes
+- This repo has patch files only. No ROMs, translation files or game dumps.
+- Cheat files to turn on by hand are in `patches/<title ID>/cheats.txt`. Copy one to `luma/titles/<title ID>/cheats.txt`.
+- After changing a patch, run `python3 tools/make_zips.py` to rebuild the downloads.
+- `python3 tools/check_plugins.py` checks that Luma will accept every plugin.
+- To build the installer, install devkitPro's 3DS tools and run `make` in `installer/`.
+- Most codes come from the [60FPS-AR-CHEATS-3DS](https://github.com/Reshiban/60FPS-AR-CHEATS-3DS) list and the [GBAtemp 60 FPS thread](https://gbatemp.net/threads/60-fps-patches-cheat-codes-releases-and-discussion.550527/).
