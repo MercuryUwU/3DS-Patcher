@@ -1,0 +1,19 @@
+These patches load by themselves when the game starts. You do not need them
+if you use the cheats in the luma folder.
+
+IMPORTANT: code.ips does not check your game version. On a different version
+the game can crash. Use them only if you know they fit your game.
+
+How to use
+1. Copy the luma folder from here to your SD card.
+2. For code.ips: hold SELECT at boot and turn on "Enable game patching".
+   For the plugin: Rosalina menu (L + Down + Select) > Plugin Loader: Enabled.
+3. Turn off the 60 FPS cheat for that game. Do not use both.
+
+To remove one, delete that game's file from the SD card.
+
+Checked
+- Fire Emblem Awakening and Fates: match Mercury's game dumps.
+- Super Mario 3D Land: not checked, there is no dump of it.
+- Pokemon Alpha Sapphire: Sango plugin v7.6.0, only for v1.4.
+- Majora's Mask: Project Restoration adds features, the game stays 30 FPS.

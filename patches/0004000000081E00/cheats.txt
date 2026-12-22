@@ -1,22 +1,28 @@
-[True 60 FPS v1.0]
-10908698 00000000
-{Power Hungry / High Performance Demanding. Not stable for 3DS. If it cannot hold 60, game slows down. Some sequences sped up.}
-[60 FPS'ish v1.0]
-10908698 00000404
-{Game Runs Faster - double-speed style. Not stable for 3DS.}
-[30 FPS v1.0]
-10908698 00000101
-{Best for Citra. Not stable for 3DS. Recommended practical option on New 3DS.}
-[Default 20 FPS v1.0]
-10908698 00000202
+# Metal Gear Solid: Snake Eater 3D (USA)
+# True 60 needs a lot of power. The game slows down when it cannot hold 60.
+# 60 fast mode: game runs faster. 30 is the best choice on a New 3DS.
+# Turn on one cheat at a time.
+
 [True 60 FPS v1.1]
 10947FC0 00000000
-{Power Hungry / High Performance Demanding. Not stable for 3DS. If it cannot hold 60, game slows down. Some sequences sped up.}
-[60 FPS'ish v1.1]
+
+[60 FPS fast mode v1.1]
 10947FC0 00000404
-{Game Runs Faster - double-speed style. Not stable for 3DS.}
+
 [30 FPS v1.1]
 10947FC0 00000101
-{Best for Citra. Not stable for 3DS. Recommended practical option on New 3DS.}
-[Default 20 FPS v1.1]
+
+[20 FPS (default) v1.1]
 10947FC0 00000202
+
+[True 60 FPS v1.0]
+10908698 00000000
+
+[60 FPS fast mode v1.0]
+10908698 00000404
+
+[30 FPS v1.0]
+10908698 00000101
+
+[20 FPS (default) v1.0]
+10908698 00000202

@@ -1,4 +1,33 @@
-[60 FPS (Always On) v1.0]
-*60 FPS from the start, without pressing L + R. For the game as released (1.0).
+# Dragon Quest VIII (USA)
+# Codes: Reshiban DB, by @NanashiFinal13 and @lucky. Game runs faster.
+# If the first cheat does nothing, use the press R one after loading your save.
+
+[60 FPS]
+D3000000 08000000
+002A6FD8 00000100
+D2000000 00000000
+
+[60 FPS (hold R = 30)]
+D3000000 08000000
+002A6FD8 00000100
+DD000000 00000100
+002A6FD8 00010100
+D0000000 00000000
+D2000000 00000000
+
+[30 FPS]
+D3000000 08000000
+002A6FD8 00010100
+D2000000 00000000
+
+[60 FPS press R (after loading)]
+282A6FDA 00000000
+DD000000 00000100
 082A6FDA 003C0000
+D2000000 00000000
+
+[30 FPS press R (after loading)]
+282A6FDA 00000000
+DD000000 00000100
+082A6FDA 001E0000
 D2000000 00000000

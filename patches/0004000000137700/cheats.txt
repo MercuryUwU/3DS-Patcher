@@ -1,9 +1,13 @@
-[EXPERIMENTAL 60FPS dungeon USA - author LazyTomato region/version unstated, NOT tested on USA v2.0 final, spare save, disable if crash]
+# Puzzle & Dragons Z + Super Mario Bros. Edition (USA)
+# Codes: LazyTomato, GBAtemp. Made for an unknown version, use a spare save.
+# 60 in dungeons keeps normal speed, the overworld runs faster.
+
+[60 FPS everywhere (experimental)]
 0011434C E3500001
 00114378 E3500001
 2039C614 0000003C
-{GBAtemp 60FPS thread post 795. Smooth dungeons normal speed, overworld sped up.}
-[EXPERIMENTAL Auto 30 overworld / 60 dungeons - no Mario half]
+
+[60 dungeons, 30 overworld (exp.)]
 6811B728 00000000
 0011434C E3500002
 00114378 E3500002
@@ -16,7 +20,8 @@ D0000000 00000000
 003472D8 00000000
 D0000000 00000000
 D0000000 00000000
-[30 FPS undo]
+
+[30 FPS (undo)]
 0011434C E3500002
 00114378 E3500002
 003472D8 00000000

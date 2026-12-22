@@ -1,0 +1,17 @@
+# Fire Emblem Fates: Special Edition (USA)
+# Codes: Reshiban DB, by @NanashiFinal13. Game runs faster.
+# Do not use together with code.ips.
+
+[60 FPS]
+006DCA94 00000001
+
+[60 FPS (hold R = 30)]
+D3000000 00000000
+006DCA94 00000001
+DD000000 00000100
+006DCA94 00000002
+D0000000 00000000
+D2000000 00000000
+
+[30 FPS]
+006DCA94 00000002

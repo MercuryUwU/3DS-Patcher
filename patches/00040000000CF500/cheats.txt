@@ -1,6 +1,31 @@
-[60FPS v1.0 base no-update - EXPERIMENTAL speed-up, game runs faster, spare save]
-080D82CC 00000001
-{Reshiban DB @blizzardy. Mercury base game, no update installed.}
+# Dragon Quest Monsters 2 (JPN)
+# Codes: Reshiban DB, by @blizzardy. Game runs faster.
+# v1.0 = no update installed.
 
-[Default 30FPS v1.0 base]
+[60 FPS v1.1]
+080D9900 00000001
+
+[60 FPS v1.1 (hold R = 30)]
+D3000000 00000000
+080D9900 00000001
+DD000000 00000100
+080D9900 00000002
+D0000000 00000000
+D2000000 00000000
+
+[30 FPS v1.1]
+080D9900 00000002
+
+[60 FPS v1.0]
+080D82CC 00000001
+
+[60 FPS v1.0 (hold R = 30)]
+D3000000 00000000
+080D82CC 00000001
+DD000000 00000100
+080D82CC 00000002
+D0000000 00000000
+D2000000 00000000
+
+[30 FPS v1.0]
 080D82CC 00000002

@@ -1,7 +1,24 @@
-[60FPS (Hold B button for 30FPS) EXPERIMENTAL]
+# Luigi's Mansion (USA)
+# Codes: Reshiban DB, by @NanashiFinal13, edited by @Hazerou.
+# Normal speed. Cutscenes are fast unless you use the cutscene version.
+
+[60 FPS (normal speed cutscenes)]
+004BECC0 00000001
+D0000000 00000000
+5049416C 00000000
+004BECC0 00000002
+D2000000 00000000
+
+[60 FPS (hold B = 30)]
 D3000000 00000000
 204BECC0 00000001
 DD000000 00000002
 204BECC0 00000002
 D0000000 00000000
-{Game runs normal except cinematics fast, coins disappear faster. Hold B in cinematics. Codes by @NanashiFinal13, Reshiban DB USA.}
+D2000000 00000000
+
+[60 FPS]
+204BECC0 00000001
+
+[30 FPS]
+204BECC0 00000002

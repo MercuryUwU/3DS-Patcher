@@ -1,0 +1,22 @@
+# Chibi-Robo! Zip Lash (USA)
+# Made from a dump of the game code. NOT TESTED on a 3DS yet, use a spare save.
+# Expected to keep normal speed.
+# It checks the game code first and does nothing on a different version.
+
+[60 FPS (untested)]
+501172E4 E597002C
+501172EC E3500001
+501172F4 0A000019
+001172E4 E3A00001
+001172EC E587002C
+001172F4 EA000019
+D2000000 00000000
+
+[Undo 60 FPS]
+501172E4 E3A00001
+501172EC E587002C
+501172F4 EA000019
+001172E4 E597002C
+001172EC E3500001
+001172F4 0A000019
+D2000000 00000000

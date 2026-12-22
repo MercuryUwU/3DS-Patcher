@@ -1,0 +1,14 @@
+# Dragon Quest Monsters: Joker 3 (JPN)
+# Made from a dump of the game code. NOT TESTED on a 3DS yet, use a spare save.
+# The game may run faster than normal.
+# It checks the game code first and does nothing on a different version.
+
+[60 FPS (untested)]
+5010D284 E5940090
+0010D284 E3A00001
+D2000000 00000000
+
+[Undo 60 FPS]
+5010D284 E3A00001
+0010D284 E5940090
+D2000000 00000000

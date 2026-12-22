@@ -1,0 +1,18 @@
+# Dragon Quest VII (USA)
+# Made from a dump of the game code. NOT TESTED on a 3DS yet, use a spare save.
+# The game may run faster than normal.
+# It checks the game code first and does nothing on a different version.
+
+[60 FPS (untested)]
+5023A914 0A00000C
+5023AA48 0A000005
+0023A914 E1A00000
+0023AA48 E1A00000
+D2000000 00000000
+
+[Undo 60 FPS]
+5023A914 E1A00000
+5023AA48 E1A00000
+0023A914 0A00000C
+0023AA48 0A000005
+D2000000 00000000

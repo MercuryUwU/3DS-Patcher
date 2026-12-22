@@ -1,3 +1,6 @@
+# Pokemon Alpha Sapphire v1.4 (USA)
+# Normal speed. For v1.4 only. Do not use together with the Sango plugin.
+
 [60 FPS normal speed v1.4]
 0010E36C E3A06001
 0010E370 E3A0C002

@@ -1,11 +1,35 @@
+# Yo-kai Watch Busters 2: Sword (JPN)
+# Codes: Reshiban DB, by @lucky and @NanashiFinal13.
+# Turn on one cheat at a time.
+
 [60 FPS v1.5]
 208F5615 00000001
-{Reshiban code by @lucky. Sword JPN v1.5 only. Enable ONE code.}
 
-[60 FPS v1.5 Hold R for 30 FPS]
+[60 FPS v1.5 (hold R = 30)]
 D3000000 00000000
 208F5615 00000001
 DD000000 00000100
 208F5615 00000002
+D0000000 00000000
 D2000000 00000000
-{Reshiban code by @lucky. Do not enable together with plain 60 FPS.}
+
+[30 FPS v1.5]
+208F5615 00000002
+
+[60 FPS v1.4]
+208F4615 00000001
+
+[30 FPS v1.4]
+208F4615 00000002
+
+[60 FPS v1.2]
+208F2615 00000001
+
+[30 FPS v1.2]
+208F2615 00000002
+
+[60 FPS v1.0]
+208F1615 00000001
+
+[30 FPS v1.0]
+208F1615 00000002

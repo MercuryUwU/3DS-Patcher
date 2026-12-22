@@ -1,4 +1,7 @@
-[60 FPS v3 (30 FPS on (Boss) Battles)]
+# Mario & Luigi: Paper Jam (USA)
+# 60 FPS in the world, 30 FPS in battles.
+
+[60 FPS (battles stay 30)]
 D3000000 30000000
 56949F7C 01010101
 26949F7D 00000000

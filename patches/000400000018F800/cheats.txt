@@ -1,0 +1,14 @@
+# 7th Dragon III Code: VFD (USA)
+# Made from a dump of the game code. NOT TESTED on a 3DS yet, use a spare save.
+# The game may run faster than normal.
+# It checks the game code first and does nothing on a different version.
+
+[60 FPS (untested)]
+5010F88C E8810021
+0010F88C E8810009
+D2000000 00000000
+
+[Undo 60 FPS]
+5010F88C E8810009
+0010F88C E8810021
+D2000000 00000000

@@ -1,1 +1,0 @@
-Tales of the Abyss USA - native 30 gameplay / 60 menus. Old code 0050B71C 00000001 is DOUBLE SPEED (GBAtemp p4, EUR+USA tested), NOT true 60 - do not use/stage. EUR 000400000005D700, JPN 000400000004A700. Claimed newer true-60 repo not verified/retrieved. Clock+L2 only.

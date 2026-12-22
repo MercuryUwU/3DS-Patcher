@@ -1,5 +1,17 @@
+# Yo-kai Watch 2: Psychic Specters (USA)
+# Codes: Reshiban DB, by @NanashiFinal13. Changes only the one byte that holds the frame limit.
+# Turn on one cheat at a time.
+
 [60 FPS]
-0086126C 00000101
+2086126D 00000001
+
+[60 FPS (hold R = 30)]
+D3000000 00000000
+2086126D 00000001
+DD000000 00000100
+2086126D 00000002
+D0000000 00000000
+D2000000 00000000
 
 [30 FPS]
-0086126C 00000201
+2086126D 00000002

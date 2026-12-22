@@ -1,0 +1,145 @@
+[
+ {
+  "title_id": "00040000000AFC00",
+  "name": "Digimon World Re:Digitize Decode (JPN)",
+  "speed": "normal",
+  "patches": [
+   {
+    "address": "0010557C",
+    "old": "E1A04000",
+    "new": "E3A04001"
+   },
+   {
+    "address": "00105580",
+    "old": "E587001C",
+    "new": "E587401C"
+   }
+  ]
+ },
+ {
+  "title_id": "0004000000163000",
+  "name": "Chibi-Robo! Zip Lash (USA)",
+  "speed": "normal",
+  "patches": [
+   {
+    "address": "001172E4",
+    "old": "E597002C",
+    "new": "E3A00001"
+   },
+   {
+    "address": "001172EC",
+    "old": "E3500001",
+    "new": "E587002C"
+   },
+   {
+    "address": "001172F4",
+    "old": "0A000019",
+    "new": "EA000019"
+   }
+  ]
+ },
+ {
+  "title_id": "00040000000BA800",
+  "name": "Pokemon Mystery Dungeon: Gates to Infinity (USA)",
+  "speed": "faster",
+  "patches": [
+   {
+    "address": "004A69F8",
+    "old": "83A07001",
+    "new": "E3A07001"
+   }
+  ]
+ },
+ {
+  "title_id": "0004000000174600",
+  "name": "Pokemon Super Mystery Dungeon (USA)",
+  "speed": "faster",
+  "patches": [
+   {
+    "address": "006644EC",
+    "old": "83A07001",
+    "new": "E3A07001"
+   }
+  ]
+ },
+ {
+  "title_id": "0004000000174F00",
+  "name": "Medarot 9 Kuwagata Ver. (JPN)",
+  "speed": "faster",
+  "patches": [
+   {
+    "address": "003D64D8",
+    "old": "E1D414B2",
+    "new": "E3A01001"
+   },
+   {
+    "address": "003D6C28",
+    "old": "E1D414B2",
+    "new": "E3A01001"
+   }
+  ]
+ },
+ {
+  "title_id": "000400000016AD00",
+  "name": "Dragon Quest Monsters: Joker 3 (JPN)",
+  "speed": "faster",
+  "patches": [
+   {
+    "address": "0010D284",
+    "old": "E5940090",
+    "new": "E3A00001"
+   }
+  ]
+ },
+ {
+  "title_id": "000400000018F800",
+  "name": "7th Dragon III Code: VFD (USA)",
+  "speed": "faster",
+  "patches": [
+   {
+    "address": "0010F88C",
+    "old": "E8810021",
+    "new": "E8810009"
+   }
+  ]
+ },
+ {
+  "title_id": "000400000018EF00",
+  "name": "Dragon Quest VII (USA)",
+  "speed": "faster",
+  "patches": [
+   {
+    "address": "0023A914",
+    "old": "0A00000C",
+    "new": "E1A00000"
+   },
+   {
+    "address": "0023AA48",
+    "old": "0A000005",
+    "new": "E1A00000"
+   }
+  ]
+ },
+ {
+  "title_id": "00040000001CB100",
+  "name": "Captain Toad: Treasure Tracker (USA)",
+  "speed": "faster",
+  "patches": [
+   {
+    "address": "0023DAA0",
+    "old": "E3A01043",
+    "new": "E3A01003"
+   },
+   {
+    "address": "0023DB78",
+    "old": "E3A01043",
+    "new": "E3A01003"
+   },
+   {
+    "address": "0023DC4C",
+    "old": "E3A01043",
+    "new": "E3A01003"
+   }
+  ]
+ }
+]

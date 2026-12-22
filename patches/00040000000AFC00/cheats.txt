@@ -1,0 +1,18 @@
+# Digimon World Re:Digitize Decode (JPN)
+# Made from a dump of the game code. NOT TESTED on a 3DS yet, use a spare save.
+# Expected to keep normal speed.
+# It checks the game code first and does nothing on a different version.
+
+[60 FPS (untested)]
+5010557C E1A04000
+50105580 E587001C
+0010557C E3A04001
+00105580 E587401C
+D2000000 00000000
+
+[Undo 60 FPS]
+5010557C E3A04001
+50105580 E587401C
+0010557C E1A04000
+00105580 E587001C
+D2000000 00000000

@@ -1,0 +1,18 @@
+# Medarot 9 Kuwagata Ver. (JPN)
+# Made from a dump of the game code. NOT TESTED on a 3DS yet, use a spare save.
+# The game may run faster than normal.
+# It checks the game code first and does nothing on a different version.
+
+[60 FPS (untested)]
+503D64D8 E1D414B2
+503D6C28 E1D414B2
+003D64D8 E3A01001
+003D6C28 E3A01001
+D2000000 00000000
+
+[Undo 60 FPS]
+503D64D8 E3A01001
+503D6C28 E3A01001
+003D64D8 E1D414B2
+003D6C28 E1D414B2
+D2000000 00000000

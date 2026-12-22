@@ -1,0 +1,22 @@
+# Captain Toad: Treasure Tracker (USA)
+# Made from a dump of the game code. NOT TESTED on a 3DS yet, use a spare save.
+# The game may run faster than normal.
+# It checks the game code first and does nothing on a different version.
+
+[60 FPS (untested)]
+5023DAA0 E3A01043
+5023DB78 E3A01043
+5023DC4C E3A01043
+0023DAA0 E3A01003
+0023DB78 E3A01003
+0023DC4C E3A01003
+D2000000 00000000
+
+[Undo 60 FPS]
+5023DAA0 E3A01003
+5023DB78 E3A01003
+5023DC4C E3A01003
+0023DAA0 E3A01043
+0023DB78 E3A01043
+0023DC4C E3A01043
+D2000000 00000000

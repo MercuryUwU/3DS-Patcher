@@ -1,5 +1,9 @@
-[EXPERIMENTAL 60FPS v1.6.0 JPN - game x2 speed, unstable]
+# Hyrule Warriors Legends v1.6.0 (JPN)
+# Codes: Reshiban DB, by @NanashiFinal13.
+# Characters move at double speed. Unstable, 42 to 60 FPS in battle.
+
+[60 FPS v1.6.0]
 080662E8 00000000
-{Character moves x2. Battle 42-60, menu 100. Codes by @NanashiFinal13 via Reshiban}
-[30FPS v1.6.0 JPN]
+
+[30 FPS v1.6.0]
 080662E8 00000001

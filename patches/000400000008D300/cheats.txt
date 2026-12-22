@@ -1,7 +1,16 @@
-[60FPS for 3DS (Hold R button for 30FPS) EXPERIMENTAL]
+# Kingdom Hearts 3D (USA)
+# Codes: Reshiban DB, by @Hazerou. Normal speed reported.
+
+[60 FPS]
+2055BDE0 00000001
+
+[60 FPS (hold R = 30)]
 D3000000 00000000
 2055BDE0 00000001
 DD000000 00000100
 2055BDE0 00000002
 D0000000 00000000
-{Codes by @Hazerou, Reshiban DB USA. Normal speed reported.}
+D2000000 00000000
+
+[30 FPS]
+2055BDE0 00000002
