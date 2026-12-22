@@ -1,0 +1,25 @@
+000400000011C500|Pokemon Alpha Sapphire|v1.4
+00040000001CEF00|Yo-kai Blasters White Dog|v2.4
+00040000001CEB00|Yo-kai Blasters Red Cat|v2.4
+0004000000167700|Yo-kai Watch 1|v1.2
+00040000001B2700|Yo-kai Watch 2 Psychic|
+00040000001D6700|Yo-kai Watch 3|v1.2
+0004000000132700|Mario & Luigi Paper Jam|
+00040000001D1400|Bowser's Inside Story|v1.2
+000400000008D300|Kingdom Hearts 3D|
+00040000001D1900|Luigi's Mansion|
+000400000017BA00|Bravely Second|
+0004000000137700|Puzzle & Dragons Z+Mario|
+00040000001B4000|Fire Emblem Echoes|v1.1
+00040000000A0500|Fire Emblem Awakening|
+0004000000179800|Fire Emblem Fates SE|
+0004000000081E00|Metal Gear Solid 3D|v1.1
+0004000000125500|Majora's Mask 3D|v1.1
+000400000018F100|Dragon Quest VIII|
+000400000016ED00|Final Fantasy Explorers|
+0004000000061300|Tales of the Abyss|
+00040000000C8C00|Sonic Lost World|
+0004000000054000|Super Mario 3D Land|
+00040000000BA800|Mystery Dungeon Gates|
+0004000000062300|Sonic Generations|
+00040000000C6400|Project X Zone|

@@ -1,0 +1,6 @@
+build/
+romfs/luma/
+*.elf
+*.smdh
+*.3dsx
+*.map

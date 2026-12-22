@@ -3,12 +3,25 @@
 Mercury 3DS 60 FPS patches for USA games on their last update. 60 FPS turns on by itself when the game starts: no cheat menu, no FPS counter.
 
 ## Install
-1. Back up your saves.
-2. Copy the `luma/` folder to the root of your SD card. Choose merge and replace.
+Back up your saves first.
+
+**With the installer app (easiest).** Get `usa-auto60-installer.3dsx` onto the 3DS in one of two ways, then press A in the app:
+- Copy it to the `3ds` folder on your SD card and open it from the Homebrew Launcher.
+- Or open the Homebrew Launcher, press Y, and run `3dslink usa-auto60-installer.3dsx` on a computer on the same Wi-Fi.
+
+The app copies every patch, moves old patches for those games to `/3ds/usa60-backup`, turns the Plugin Loader on, and tells you if a downloaded game is missing the update its patch needs.
+
+**By hand.**
+1. Copy the `luma/` folder to the root of your SD card. Choose merge and replace.
+2. Each folder in `luma/plugins/` must hold only one `.3gx` file. Luma loads the first one it finds.
 3. Fire Emblem Awakening, Fates and Echoes, and Mystery Dungeon Gates: delete any old `code.ips` in `luma/titles/<title ID>/`. The old patch and the new plugin must not run together.
-4. Hold Select while turning the 3DS on and turn on **Enable game patching** (Sonic Generations and Project X Zone need it).
-5. In Rosalina (L + Down + Select), set **Plugin Loader** to **Enabled**.
-6. New 3DS only: in Rosalina > New 3DS menu, turn on **Clock + L2**. Without it most of these games cannot reach 60.
+4. In Rosalina (L + Down + Select), set **Plugin Loader** to **Enabled**.
+
+**Both ways.**
+- Hold Select while turning the 3DS on and turn on **Enable game patching**. Sonic Generations and Project X Zone need it.
+- New 3DS only: in Rosalina > New 3DS menu, turn on **Clock + L2**. Without it most of these games cannot reach 60.
+
+**Did it work?** The screen flashes for a moment when a plugin loads. Then press Select in the game: a menu named "Auto 60 FPS" opens. If it opens but the game is still at 30, your game version does not match the patch.
 
 **Game crashes?** Delete that game's folder in `luma/plugins/` or `luma/titles/`. The game goes back to normal and your save stays.
 
@@ -45,7 +58,7 @@ No patch can make the 3DS faster. A heavy game still drops below 60 in busy scen
 | Sonic Generations | `0004000000062300` | Should be normal speed (`code.ips`) |
 | Project X Zone | `00040000000C6400` | Should be normal speed (`code.ips`) |
 
-New Super Mario Bros. 2 Gold already runs at 60, so it has no patch.
+New Super Mario Bros. 2 Gold already runs at 60, so it has no patch. If you have the old one, delete `luma/plugins/0004000000137E00/`.
 
 ## Optional folders
 Copy the `luma/` folder inside one of these only if you want it.
@@ -60,4 +73,5 @@ Captain Toad, The Sims 3, Paper Mario Sticker Star, Chibi-Robo Zip Lash, Project
 - This repo has patch files only. No ROMs, translation files or game dumps.
 - Cheat files to turn on by hand are in `patches/<title ID>/cheats.txt`. Copy one to `luma/titles/<title ID>/cheats.txt`.
 - `python3 tools/check_plugins.py` checks that Luma will accept every plugin.
+- To build the installer, install devkitPro's 3DS tools and run `make` in `installer/`.
 - Most codes come from the [60FPS-AR-CHEATS-3DS](https://github.com/Reshiban/60FPS-AR-CHEATS-3DS) list and the [GBAtemp 60 FPS thread](https://gbatemp.net/threads/60-fps-patches-cheat-codes-releases-and-discussion.550527/).
