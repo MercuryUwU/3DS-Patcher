@@ -255,7 +255,7 @@ static bool setSpeedBoost(bool on)
 static void changeSpeedBoost(bool on)
 {
 	if (setSpeedBoost(on))
-		printf("New 3DS speed boost: %s.\nRestart the 3DS now.\n", on ? "on" : "off");
+		printf("New 3DS speed boost: %s after a restart.\n", on ? "on" : "off");
 	else
 		printf("\x1b[31mCould not change the New 3DS speed\nboost. Hold Select while turning on the\n3DS and set New 3DS CPU to %s.\x1b[0m\n", on ? "Clock+L2" : "Off");
 }
@@ -314,10 +314,28 @@ static void install(void)
 
 	bool isNew = false;
 	APT_CheckNew3DS(&isNew);
-	if (isNew) changeSpeedBoost(true);
+	if (isNew) {
+		// Luma saves its settings shortly after the Plugin Loader is turned on.
+		// That would undo the change, so wait for it.
+		svcSleepThread(1000000000LL);
+		changeSpeedBoost(true);
+	}
 
 	printf("\n");
 	reportMissingUpdates();
+}
+
+// Luma only reads its settings when the 3DS starts. Until then, opening its menu
+// can write the old ones back.
+static void restart(void)
+{
+	Result res = ptmSysmInit();
+	if (R_SUCCEEDED(res)) {
+		res = PTMSYSM_RebootAsync(0);
+		ptmSysmExit();
+	}
+	if (R_SUCCEEDED(res)) printf("\nRestarting...\n");
+	else printf("\n\x1b[31mCould not restart. Hold POWER to turn the\n3DS off, then turn it on again.\x1b[0m\n");
 }
 
 int main(void)
@@ -342,16 +360,26 @@ int main(void)
 		printf("This app file is damaged.\nSTART: exit\n");
 	}
 
+	bool changed = false; // START then restarts the 3DS instead of closing the app
 	while (aptMainLoop()) {
 		hidScanInput();
 		u32 keys = hidKeysDown();
-		if (keys & KEY_START) break;
+		if (keys & KEY_START) {
+			if (!changed) break;
+			restart();
+			changed = false; // if it could not restart, START closes the app
+		}
 		if (ready && (keys & KEY_A)) {
 			ready = false;
 			install();
-			printf("\nSTART: exit\n");
+			changed = true;
+			printf("\nSTART: restart the 3DS\n");
 		}
-		if (isNew && (keys & KEY_Y)) changeSpeedBoost(false);
+		if (isNew && (keys & KEY_Y)) {
+			changeSpeedBoost(false);
+			changed = true;
+			printf("START: restart the 3DS\n");
+		}
 		gfxFlushBuffers();
 		gfxSwapBuffers();
 		gspWaitForVBlank();
