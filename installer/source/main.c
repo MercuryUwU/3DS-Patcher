@@ -194,6 +194,56 @@ static bool gamePatchingOff(void)
 	return value == 0;
 }
 
+// Sets Luma's own "New 3DS CPU" option, which games get when they start. The old
+// file is kept in the backup folder. Returns false if nothing could be changed.
+static bool setSpeedBoost(bool on)
+{
+	static const char *key = "app_launch_new_3ds_cpu";
+	static char old[0x8000], new[0x8000 + 32];
+
+	FILE *f = fopen("sdmc:/luma/config.ini", "rb");
+	if (!f) return false;
+	size_t size = fread(old, 1, sizeof(old) - 1, f);
+	bool whole = !ferror(f) && size < sizeof(old) - 1;
+	fclose(f);
+	old[size] = 0;
+	if (!whole || strlen(old) + 1 < size) return false; // a zero at the very end is fine
+
+	// Find the line that starts with the key, so comments are left alone.
+	char *line = old;
+	while (line && strncmp(line, key, strlen(key)) != 0) {
+		line = strchr(line, '\n');
+		if (line) line++;
+	}
+	if (!line) return false;
+	char *end = line + strcspn(line, "\r\n");
+
+	int length = snprintf(new, sizeof(new), "%.*s%s = %s%s", (int)(line - old), old, key, on ? "clock+l2" : "off", end);
+	if (length < 0 || (size_t)length >= sizeof(new)) return false;
+	if (strcmp(old, new) == 0) return true;
+
+	// Write the new file next to the old one first, so a failure cannot lose it.
+	f = fopen("sdmc:/luma/config.ini.new", "wb");
+	if (!f) return false;
+	bool ok = fwrite(new, 1, length, f) == (size_t)length;
+	ok = fclose(f) == 0 && ok;
+	if (!ok) {
+		remove("sdmc:/luma/config.ini.new");
+		return false;
+	}
+	remove(BACKUP_DIR "/config.ini");
+	if (rename("sdmc:/luma/config.ini", BACKUP_DIR "/config.ini") != 0) return false;
+	return rename("sdmc:/luma/config.ini.new", "sdmc:/luma/config.ini") == 0;
+}
+
+static void changeSpeedBoost(bool on)
+{
+	if (setSpeedBoost(on))
+		printf("New 3DS speed boost: %s.\nRestart the 3DS now.\n", on ? "on" : "off");
+	else
+		printf("\x1b[31mCould not change the New 3DS speed\nboost. Hold Select while turning on the\n3DS and set New 3DS CPU to %s.\x1b[0m\n", on ? "Clock+L2" : "Off");
+}
+
 static bool hasTitle(const u64 *list, u32 count, u64 id)
 {
 	for (u32 i = 0; i < count; i++)
@@ -247,7 +297,7 @@ static void install(void)
 
 	bool isNew = false;
 	APT_CheckNew3DS(&isNew);
-	if (isNew) printf("Turn on Clock + L2 in Rosalina >\nNew 3DS menu for the best speed.\n");
+	if (isNew) changeSpeedBoost(true);
 
 	printf("\n");
 	reportMissingUpdates();
@@ -259,12 +309,17 @@ int main(void)
 	PrintConsole top;
 	consoleInit(GFX_TOP, &top);
 
+	bool isNew = false;
+	APT_CheckNew3DS(&isNew);
+
 	printf("USA auto 60 FPS installer\n\n");
 	bool ready = R_SUCCEEDED(romfsInit()) && loadGames();
 	if (ready) {
 		printf("%d game patches in this app.\n\n", gameCount);
 		printf("Back up your saves first. The patches\nhave not been tested on every game.\n\n");
 		printf("Old patches for these games are moved to\n/3ds/usa60-backup, not deleted.\n\n");
+		printf("In a game, L + R + D-pad Down switches\nbetween 60 FPS and normal.\n\n");
+		if (isNew) printf("Installing also turns on the New 3DS\nspeed boost for all games.\nY: turn the boost off\n\n");
 		printf("A: install     START: exit\n\n");
 	} else {
 		printf("This app file is damaged.\nSTART: exit\n");
@@ -279,6 +334,7 @@ int main(void)
 			install();
 			printf("\nSTART: exit\n");
 		}
+		if (isNew && (keys & KEY_Y)) changeSpeedBoost(false);
 		gfxFlushBuffers();
 		gfxSwapBuffers();
 		gspWaitForVBlank();
