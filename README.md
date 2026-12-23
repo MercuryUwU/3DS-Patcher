@@ -71,8 +71,3 @@ The installer app leaves these out. Ocarina of Time is risky, and the rest were 
 
 ## Notes
 - This repo has patch files only. No ROMs, translation files or game dumps.
-- Cheat files to turn on by hand are in `patches/<title ID>/cheats.txt`. Copy one to `luma/titles/<title ID>/cheats.txt`.
-- After changing a patch, run `python3 tools/make_zips.py` to rebuild the downloads.
-- `python3 tools/check_plugins.py` checks that Luma will accept every plugin.
-- To build the installer, install devkitPro's 3DS tools and run `make` in `installer/`.
-- Most codes come from the [60FPS-AR-CHEATS-3DS](https://github.com/Reshiban/60FPS-AR-CHEATS-3DS) list and the [GBAtemp 60 FPS thread](https://gbatemp.net/threads/60-fps-patches-cheat-codes-releases-and-discussion.550527/).
