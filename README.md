@@ -32,7 +32,7 @@ The app copies every patch, moves old patches for those games to `/3ds/usa60-bac
 **Game crashes?** Delete that game's folder in `luma/plugins/` or `luma/titles/`. The game goes back to normal and your save stays.
 
 ## What to expect
-No patch can make the 3DS faster. A heavy game still drops below 60 in busy scenes. The six games marked "New" have only been checked on a computer so far.
+No patch can make the 3DS faster. A heavy game still drops below 60 in busy scenes. The games marked "New" have only been checked on a computer so far.
 
 "Fast" means the game itself also runs faster, up to double speed, because its timing is tied to the frame rate.
 
@@ -41,7 +41,7 @@ No patch can make the 3DS faster. A heavy game still drops below 60 in busy scen
 | [Pokemon Alpha Sapphire v1.4](games/Pokemon-Alpha-Sapphire/) | `000400000011C500` | Normal speed | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Pokemon-Alpha-Sapphire/Pokemon-Alpha-Sapphire.zip) |
 | [Yo-kai Watch Blasters White v2.4](games/Yo-kai-Watch-Blasters-White/) | `00040000001CEF00` | Normal speed | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Yo-kai-Watch-Blasters-White/Yo-kai-Watch-Blasters-White.zip) |
 | [Yo-kai Watch Blasters Red v2.4](games/Yo-kai-Watch-Blasters-Red/) | `00040000001CEB00` | Normal speed | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Yo-kai-Watch-Blasters-Red/Yo-kai-Watch-Blasters-Red.zip) |
-| [Yo-kai Watch 1 v1.2](games/Yo-kai-Watch-1/) | `0004000000167700` | Some glitches or tearing | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Yo-kai-Watch-1/Yo-kai-Watch-1.zip) |
+| [Yo-kai Watch 1 v1.2](games/Yo-kai-Watch-1/) | `0004000000167700` | Some glitches or tearing. The map may not follow you | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Yo-kai-Watch-1/Yo-kai-Watch-1.zip) |
 | [Yo-kai Watch 2 Psychic Specters](games/Yo-kai-Watch-2-Psychic-Specters/) | `00040000001B2700` | Speed not confirmed | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Yo-kai-Watch-2-Psychic-Specters/Yo-kai-Watch-2-Psychic-Specters.zip) |
 | [Yo-kai Watch 3](games/Yo-kai-Watch-3/) | `00040000001D6700` | Code made for v1.2, not checked on v1.3 | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Yo-kai-Watch-3/Yo-kai-Watch-3.zip) |
 | [Mario & Luigi Paper Jam](games/Mario-Luigi-Paper-Jam/) | `0004000000132700` | World 60, battles stay 30 | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Mario-Luigi-Paper-Jam/Mario-Luigi-Paper-Jam.zip) |
@@ -50,7 +50,7 @@ No patch can make the 3DS faster. A heavy game still drops below 60 in busy scen
 | [Luigi's Mansion](games/Luigis-Mansion/) | `00040000001D1900` | Normal speed, cutscenes stay at 30. Hold B for 30 | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Luigis-Mansion/Luigis-Mansion.zip) |
 | [Bravely Second](games/Bravely-Second/) | `000400000017BA00` | Speed not confirmed, crashes reported | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Bravely-Second/Bravely-Second.zip) |
 | [Puzzle & Dragons Z + Mario](games/Puzzle-Dragons-Z-Mario/) | `0004000000137700` | Dungeons normal, overworld fast | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Puzzle-Dragons-Z-Mario/Puzzle-Dragons-Z-Mario.zip) |
-| [Fire Emblem Echoes v1.1](games/Fire-Emblem-Echoes/) | `00040000001B4000` | About 45 in dungeons, 50 to 55 in battle. Hold R for 30 | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Fire-Emblem-Echoes/Fire-Emblem-Echoes.zip) |
+| [Fire Emblem Echoes v1.1](games/Fire-Emblem-Echoes/) | `00040000001B4000` | Normal speed, about 45 in dungeons and 50 to 55 in battle. New patch, not tried on a 3DS yet | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Fire-Emblem-Echoes/Fire-Emblem-Echoes.zip) |
 | [Fire Emblem Awakening](games/Fire-Emblem-Awakening/) | `00040000000A0500` | Fast, 55 to 60 with drops to 42. Hold R for 30 | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Fire-Emblem-Awakening/Fire-Emblem-Awakening.zip) |
 | [Fire Emblem Fates Special Edition](games/Fire-Emblem-Fates-Special-Edition/) | `0004000000179800` | Fast, 55 to 60. Hold R for 30 | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Fire-Emblem-Fates-Special-Edition/Fire-Emblem-Fates-Special-Edition.zip) |
 | [Metal Gear Solid 3D v1.1](games/Metal-Gear-Solid-3D/) | `0004000000081E00` | Too heavy for 60: slows down | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Metal-Gear-Solid-3D/Metal-Gear-Solid-3D.zip) |
@@ -60,7 +60,7 @@ No patch can make the 3DS faster. A heavy game still drops below 60 in busy scen
 | [Tales of the Abyss](games/Tales-of-the-Abyss/) | `0004000000061300` | Double speed | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Tales-of-the-Abyss/Tales-of-the-Abyss.zip) |
 | [Sonic Lost World](games/Sonic-Lost-World/) | `00040000000C8C00` | Double speed | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Sonic-Lost-World/Sonic-Lost-World.zip) |
 | [Super Mario 3D Land](games/Super-Mario-3D-Land/) | `0004000000054000` | Fast | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Super-Mario-3D-Land/Super-Mario-3D-Land.zip) |
-| [Pokemon Mystery Dungeon Gates](games/Pokemon-Mystery-Dungeon-Gates/) | `00040000000BA800` | May do nothing: the code was only seen working on an emulator | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Pokemon-Mystery-Dungeon-Gates/Pokemon-Mystery-Dungeon-Gates.zip) |
+| [Pokemon Mystery Dungeon Gates](games/Pokemon-Mystery-Dungeon-Gates/) | `00040000000BA800` | Probably fast. New patch, not tried on a 3DS yet | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Pokemon-Mystery-Dungeon-Gates/Pokemon-Mystery-Dungeon-Gates.zip) |
 | [Sonic Generations](games/Sonic-Generations/) | `0004000000062300` | Should be normal speed (`code.ips`) | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Sonic-Generations/Sonic-Generations.zip) |
 | [Project X Zone](games/Project-X-Zone/) | `00040000000C6400` | Should be normal speed (`code.ips`) | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Project-X-Zone/Project-X-Zone.zip) |
 | [7th Dragon III Code VFD](games/7th-Dragon-III-Code-VFD/) | `000400000018F800` | Should be normal speed. New, not tried on a 3DS yet | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/7th-Dragon-III-Code-VFD/7th-Dragon-III-Code-VFD.zip) |

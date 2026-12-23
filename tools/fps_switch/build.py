@@ -34,14 +34,12 @@ NORMAL = {
     "000400000018F100": [(0x082A6FDA, 2, 1), (0x082A6FDC, 2, 0x1E)],
     "000400000016ED00": [(0x080927E8, 1, 2)],
     "00040000000A0500": [(0x004BDEFC, 1, 2)],
-    "00040000001B4000": [(0x005C84D8, 1, 0)],
     "0004000000179800": [(0x006DCA94, 1, 2)],
     "000400000017D500": [(0x080662E8, 4, 1)],
     "000400000008D300": [(0x0055BDE0, 1, 2)],
     "00040000001D1900": [(0x004BECC0, 1, 2)],
     "0004000000125500": [(0x006A4A14, 1, 2)],
     "0004000000081E00": [(0x00947FC0, 2, 0x0101)],
-    "00040000000BA800": [(0x008EA0D0, 1, 1)],
     "00040000000C8C00": [(0x080003A0, 1, 1)],
     "0004000000054000": [(0x1591621C, 1, 2)],
     "0004000000061300": [(0x0050B71C, 1, 2)],
@@ -56,16 +54,15 @@ NORMAL = {
 }
 
 # Writes that the published 60 FPS code has and Apply60 lacks: the 30 FPS lock in
-# Dragon Quest VIII and the second value in Pokemon Mystery Dungeon Gates.
+# Dragon Quest VIII.
 FAST = {
     "000400000018F100": [(0x082A6FDA, 2, 0)],
-    "00040000000BA800": [(0x008EA0E4, 1, 0)],
 }
 
 # Luigi's Mansion: its cutscenes run too fast at 60. This word is 0 in them.
 CUTSCENE = {"00040000001D1900": 0x0049416C}
 
-# Games without a published code: their plugins are made from the Alpha Sapphire
+# Games without a published code, or whose code did not do enough: their plugins are made from the Alpha Sapphire
 # one, which can also change instructions. Each entry is
 #   ((address, number of instructions, sum, hash, can move), {instruction: new value})
 # with sum and hash as in codepatch.c. The addresses are those of the first
@@ -98,12 +95,27 @@ NEW = {
         ((0x325C74, 8, 0x554FA462, 0x38F78807, 1), {3: 0xE3A00001}),
         ((0x325D0C, 10, 0xEFC950B7, 0x72802C18, 1), {3: 0xE3A00001}),
     ],
+    # Smallest frame interval 2 -> 1, for the wait and for the measured time step.
+    # The published code fixes the time step instead, so the game slows down
+    # whenever it cannot hold 60.
+    "00040000001B4000": [
+        ((0x1060F0, 12, 0x4745B00A, 0xA3BD4897, 1), {7: 0x03A04001}),
+        ((0x1097A4, 12, 0x00559210, 0x0D1761D9, 1), {3: 0xE3A02001, 4: 0x05903014}),
+    ],
+    # These two games also wait 17 ms before showing a frame, longer than one
+    # screen refresh. The published code for Gates leaves that wait in.
+    "00040000000BA800": [
+        ((0x4A695C, 8, 0x25863DC4, 0xB3D19CF1, 1), {5: 0xE320F000}),
+        ((0x4A69E0, 8, 0xE394B98A, 0xAA2B0745, 1), {6: 0xE3A07001}),
+    ],
     "0004000000174600": [
         ((0x66448C, 8, 0x1B7D38F3, 0x4D06184E, 1), {5: 0xE320F000}),
         ((0x6644D8, 8, 0xBF32D007, 0xF545F8AE, 1), {5: 0xE3A07001}),
     ],
 }
 NAMES = {
+    "00040000001B4000": ("Fire-Emblem-Echoes", "Fire Emblem Echoes"),
+    "00040000000BA800": ("Pokemon-Mystery-Dungeon-Gates", "Mystery Dungeon Gates"),
     "000400000018F800": ("7th-Dragon-III-Code-VFD", "7th Dragon III Code VFD"),
     "0004000000163000": ("Chibi-Robo-Zip-Lash", "Chibi-Robo Zip Lash"),
     "00040000001CB100": ("Captain-Toad-Treasure-Tracker", "Captain Toad"),

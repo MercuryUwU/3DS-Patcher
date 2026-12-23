@@ -2,7 +2,7 @@
 
 Title ID: `00040000000BA800`
 
-**What to expect:** May do nothing: the code was only seen working on an emulator.
+**What to expect:** Probably fast. New patch, not tried on a 3DS yet.
 
 **Too fast or glitchy?** Press **L + R + D-pad Down** in the game to go back to its normal frame rate. Press it again for 60.
 
