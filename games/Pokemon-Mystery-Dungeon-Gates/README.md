@@ -2,9 +2,9 @@
 
 Title ID: `00040000000BA800`
 
-**What to expect:** May do nothing: the code was only seen working on an emulator.
+**What to expect:** Starts at its normal speed. At 60: probably fast. New patch, not tried on a 3DS yet.
 
-**Too fast or glitchy?** Press **L + R + D-pad Down** in the game to go back to its normal frame rate. Press it again for 60.
+**Want 60?** Press **L + R + D-pad Down** in the game to turn 60 FPS on. Press it again to go back. It starts off because this game runs too fast at 60.
 
 ## Install
 1. Back up your save.

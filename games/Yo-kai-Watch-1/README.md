@@ -2,7 +2,7 @@
 
 Title ID: `0004000000167700`
 
-**What to expect:** Some glitches or tearing.
+**What to expect:** Some glitches or tearing. The map may not follow you.
 
 **Too fast or glitchy?** Press **L + R + D-pad Down** in the game to go back to its normal frame rate. Press it again for 60.
 

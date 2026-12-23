@@ -2,9 +2,9 @@
 
 Title ID: `0004000000174600`
 
-**What to expect:** Probably double speed. New, not tried on a 3DS yet. Made for the game without its update; with the update it may change nothing.
+**What to expect:** Starts at its normal speed. At 60: probably double speed. New, not tried on a 3DS yet. Made for the game without its update; with the update it may change nothing.
 
-**Too fast or glitchy?** Press **L + R + D-pad Down** in the game to go back to its normal frame rate. Press it again for 60.
+**Want 60?** Press **L + R + D-pad Down** in the game to turn 60 FPS on. Press it again to go back. It starts off because this game runs too fast at 60.
 
 ## Install
 1. Back up your save.

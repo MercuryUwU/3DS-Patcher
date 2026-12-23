@@ -8,6 +8,7 @@
 // exactly once, the plugin changes nothing.
 //
 // L + R + D-pad Down switches between 60 FPS and the game's normal frame rate.
+// Games that run too fast at 60 start at normal.
 #include <stdint.h>
 
 typedef uint32_t u32;
@@ -34,6 +35,7 @@ extern const Place places[];
 extern const u32 placeCount;
 extern const Edit edits[];
 extern const u32 editCount;
+extern const u32 startNormal; // 1 if the game starts at its normal frame rate
 extern u32 found[];  // where each place is
 extern u32 normal[]; // the instruction that each edit replaces
 
@@ -97,6 +99,7 @@ __attribute__((section(".text.first"))) void run(void)
 			found[i] = locate(&places[i], start, end);
 			if (!found[i]) state = UNKNOWN_GAME;
 		}
+		useNormal = startNormal;
 		if (state == READY)
 			for (u32 i = 0; i < editCount; i++) normal[i] = ((const u32 *)found[edits[i].place])[edits[i].word];
 	}

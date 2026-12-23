@@ -19,7 +19,6 @@
 000400000016ED00|Final Fantasy Explorers|
 0004000000061300|Tales of the Abyss|
 00040000000C8C00|Sonic Lost World|
-0004000000054000|Super Mario 3D Land|
 00040000000BA800|Mystery Dungeon Gates|
 0004000000062300|Sonic Generations|
 00040000000C6400|Project X Zone|

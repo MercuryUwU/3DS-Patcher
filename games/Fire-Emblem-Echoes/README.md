@@ -2,7 +2,7 @@
 
 Title ID: `00040000001B4000`
 
-**What to expect:** About 45 in dungeons, 50 to 55 in battle. Hold R for 30.
+**What to expect:** Normal speed, about 45 in dungeons and 50 to 55 in battle. New patch, not tried on a 3DS yet.
 
 **Too fast or glitchy?** Press **L + R + D-pad Down** in the game to go back to its normal frame rate. Press it again for 60.
 
