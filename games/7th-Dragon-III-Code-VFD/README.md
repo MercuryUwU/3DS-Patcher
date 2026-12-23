@@ -1,0 +1,19 @@
+# 7th Dragon III Code VFD
+
+Title ID: `000400000018F800`
+
+**What to expect:** Should be normal speed. New, not tried on a 3DS yet.
+
+**Too fast or glitchy?** Press **L + R + D-pad Down** in the game to go back to its normal frame rate. Press it again for 60.
+
+## Install
+1. Back up your save.
+2. [Download 7th-Dragon-III-Code-VFD.zip](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/7th-Dragon-III-Code-VFD/7th-Dragon-III-Code-VFD.zip) and unzip it.
+3. Copy the `luma/` folder to the root of your SD card. Choose merge and replace.
+4. Make sure `luma/plugins/000400000018F800/` on the SD card holds only `plugin.3gx`.
+5. In Rosalina (L + Down + Select), set **Plugin Loader** to **Enabled**.
+6. New 3DS only: hold Select while turning the 3DS on and set **New 3DS CPU** to **Clock+L2**.
+
+If nothing changes, your copy or update of the game does not match the patch. The plugin checks this first and then leaves the game alone.
+
+If the game crashes, delete `luma/plugins/000400000018F800/plugin.3gx` from the SD card. Your save stays.
