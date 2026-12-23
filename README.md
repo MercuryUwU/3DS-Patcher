@@ -7,9 +7,11 @@ Back up your saves first.
 
 **One game.** Click **Download** next to the game in the tables below, unzip it, and copy the `luma/` folder to the root of your SD card. Choose merge and replace. Each game's folder has its own steps.
 
-**All 25 USA games at once.** Get [`usa-auto60-installer.3dsx`](usa-auto60-installer.3dsx) onto the 3DS in one of two ways, then press A in the app:
-- Copy it to the `3ds` folder on your SD card and open it from the Homebrew Launcher.
-- Or open the Homebrew Launcher, press Y, and run `3dslink usa-auto60-installer.3dsx` on a computer on the same Wi-Fi.
+**All 25 USA games at once.** Use the installer app. It is a small 3DS program that puts every patch on your SD card for you:
+1. [Download usa-auto60-installer.3dsx](https://github.com/MercuryUwU/3DS-Patcher/raw/main/usa-auto60-installer.3dsx) on your computer. If it asks, sign in to GitHub first.
+2. Put the 3DS SD card in the computer and copy the file into the folder named `3ds`. Make that folder if it is not there.
+3. Put the SD card back, turn the 3DS on, and open the Homebrew Launcher.
+4. Open **USA Auto 60 FPS** and press A.
 
 The app copies every patch, moves old patches for those games to `/3ds/usa60-backup`, turns the Plugin Loader on, and tells you if a downloaded game is missing the update its patch needs.
 
