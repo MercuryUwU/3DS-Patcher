@@ -69,9 +69,6 @@ The installer app leaves these out. Ocarina of Time is risky, and the rest were 
 | [Hyrule Warriors Legends v1.6 (Japanese copy)](games/Hyrule-Warriors-Legends/) | `000400000017D500` | Double speed, unstable | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Hyrule-Warriors-Legends/Hyrule-Warriors-Legends.zip) |
 | [Yo-kai Watch Busters 2 Sword v1.5](games/Yo-kai-Watch-Busters-2-Sword/) | `00040000001C9400` | Replaces the English mod loader, so the game goes back to Japanese. To keep English, use the cheat file in `patches/00040000001C9400/` instead | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Yo-kai-Watch-Busters-2-Sword/Yo-kai-Watch-Busters-2-Sword.zip) |
 
-## No 60 FPS code found
-Captain Toad, The Sims 3, Paper Mario Sticker Star, Chibi-Robo Zip Lash, Project X Zone 2, Dragon Quest VII, 7th Dragon III, Mario & Luigi Dream Team, Pokemon Super Mystery Dungeon. Making one needs the game's own `code.bin`.
-
 ## Notes
 - This repo has patch files only. No ROMs, translation files or game dumps.
 - Cheat files to turn on by hand are in `patches/<title ID>/cheats.txt`. Copy one to `luma/titles/<title ID>/cheats.txt`.
