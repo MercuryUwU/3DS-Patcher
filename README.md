@@ -9,9 +9,11 @@ Back up your saves first.
 
 **All 31 USA games at once.** Use the installer app. It is a small 3DS program that puts every patch on your SD card for you:
 1. [Download usa-auto60-installer.3dsx](https://github.com/MercuryUwU/3DS-Patcher/raw/main/usa-auto60-installer.3dsx) on your computer. If it asks, sign in to GitHub first.
-2. Put the 3DS SD card in the computer and copy the file into the folder named `3ds`. Make that folder if it is not there.
+2. Turn the 3DS off, put its SD card in the computer and copy the file into the folder named `3ds`. Make that folder if it is not there. You can also leave the card in and send the file to `/3ds/` over Wi-Fi with a 3DS app such as 3dsDL.
 3. Put the SD card back, turn the 3DS on, and open the Homebrew Launcher.
-4. Open **USA Auto 60 FPS** and press A.
+4. Open **USA Auto 60 FPS**, press A, and wait for the list of results.
+5. Press START to exit, then restart the 3DS.
+6. Start a game from the HOME Menu as normal. 60 FPS turns on by itself.
 
 The app copies every patch, moves old patches for those games to `/3ds/usa60-backup`, turns the Plugin Loader on, turns on the speed boost if you have a New 3DS, and tells you if a downloaded game is missing the update its patch needs.
 
