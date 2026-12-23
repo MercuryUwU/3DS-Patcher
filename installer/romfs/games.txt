@@ -17,7 +17,6 @@
 0004000000125500|Majora's Mask 3D|v1.1
 000400000018F100|Dragon Quest VIII|
 000400000016ED00|Final Fantasy Explorers|
-0004000000061300|Tales of the Abyss|
 00040000000C8C00|Sonic Lost World|
 00040000000BA800|Mystery Dungeon Gates|
 0004000000062300|Sonic Generations|

@@ -7,7 +7,7 @@ Back up your saves first.
 
 **One game.** Click **Download** next to the game in the tables below, unzip it, and copy the `luma/` folder to the root of your SD card. Choose merge and replace. Each game's folder has its own steps.
 
-**All 30 USA games at once.** Use the installer app. It is a small 3DS program that puts every patch on your SD card for you:
+**All 29 USA games at once.** Use the installer app. It is a small 3DS program that puts every patch on your SD card for you:
 1. [Download usa-auto60-installer.3dsx](https://github.com/MercuryUwU/3DS-Patcher/raw/main/usa-auto60-installer.3dsx) on your computer. If it asks, sign in to GitHub first.
 2. Turn the 3DS off, put its SD card in the computer and copy the file into the folder named `3ds`. Make that folder if it is not there. You can also leave the card in and send the file to `/3ds/` over Wi-Fi with a 3DS app such as 3dsDL.
 3. Put the SD card back, turn the 3DS on, and open the Homebrew Launcher.
@@ -57,7 +57,6 @@ No patch can make the 3DS faster. A heavy game still drops below 60 in busy scen
 | [Majora's Mask 3D v1.1](games/Majoras-Mask-3D/) | `0004000000125500` | Starts at its normal speed. At 60: double speed, often drops to 30 | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Majoras-Mask-3D/Majoras-Mask-3D.zip) |
 | [Dragon Quest VIII v1.0](games/Dragon-Quest-VIII/) | `000400000018F100` | Starts at its normal speed. At 60: fast, about 45 to 50 | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Dragon-Quest-VIII/Dragon-Quest-VIII.zip) |
 | [Final Fantasy Explorers](games/Final-Fantasy-Explorers/) | `000400000016ED00` | Starts at its normal speed. At 60: fast, does not always work | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Final-Fantasy-Explorers/Final-Fantasy-Explorers.zip) |
-| [Tales of the Abyss](games/Tales-of-the-Abyss/) | `0004000000061300` | Starts at its normal speed. At 60: double speed | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Tales-of-the-Abyss/Tales-of-the-Abyss.zip) |
 | [Sonic Lost World](games/Sonic-Lost-World/) | `00040000000C8C00` | Starts at its normal speed. At 60: double speed | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Sonic-Lost-World/Sonic-Lost-World.zip) |
 | [Pokemon Mystery Dungeon Gates](games/Pokemon-Mystery-Dungeon-Gates/) | `00040000000BA800` | Starts at its normal speed. At 60: probably fast. New patch, not tried on a 3DS yet | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Pokemon-Mystery-Dungeon-Gates/Pokemon-Mystery-Dungeon-Gates.zip) |
 | [Sonic Generations](games/Sonic-Generations/) | `0004000000062300` | Should be normal speed (`code.ips`) | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Sonic-Generations/Sonic-Generations.zip) |

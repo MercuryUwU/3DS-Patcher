@@ -41,7 +41,6 @@ NORMAL = {
     "0004000000125500": [(0x006A4A14, 1, 2)],
     "0004000000081E00": [(0x00947FC0, 2, 0x0101)],
     "00040000000C8C00": [(0x080003A0, 1, 1)],
-    "0004000000061300": [(0x0050B71C, 1, 2)],
     "0004000000167700": [(0x00601951, 1, 2)],
     "00040000001B2700": [(0x0086126D, 1, 2)],
     "00040000001D6700": [(0x0092B615, 1, 2)],
@@ -62,7 +61,6 @@ FAST = {
 # They start at their normal frame rate, and the buttons turn 60 on.
 START_NORMAL = {
     "0004000000125500",  # Majora's Mask 3D
-    "0004000000061300",  # Tales of the Abyss
     "00040000000C8C00",  # Sonic Lost World
     "000400000016ED00",  # Final Fantasy Explorers
     "000400000018F100",  # Dragon Quest VIII

@@ -126,17 +126,21 @@ static bool clearOtherPlugins(const char *dir, const char *id)
 }
 
 // The Super Mario 3D Land patch that this app used to install made the game run
-// at double speed. Only that plugin is moved away.
+// at double speed. Only that plugin is moved away, and the one that was used to
+// save the game's code.
 static bool removeOldMarioPlugin(void)
 {
 	const char *id = "0004000000054000";
 	const char *path = "sdmc:/luma/plugins/0004000000054000/plugin.3gx";
-	static const char ours[] = "Auto 60 FPS";
+	static const char *const ours[] = { "Auto 60 FPS", "Save game code" };
 	size_t size;
 	char *data = readFile(path, &size);
 	bool found = false;
-	for (size_t i = 0; data && !found && i + sizeof(ours) <= size && i < 0x400; i++)
-		found = memcmp(data + i, ours, sizeof(ours) - 1) == 0;
+	for (size_t n = 0; n < sizeof(ours) / sizeof(ours[0]); n++) {
+		size_t length = strlen(ours[n]);
+		for (size_t i = 0; data && !found && i + length <= size && i < 0x400; i++)
+			found = memcmp(data + i, ours[n], length) == 0;
+	}
 	free(data);
 	return !found || backUp(path, id, "plugin.3gx");
 }
