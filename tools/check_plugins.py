@@ -2,7 +2,8 @@
 """Check that Luma3DS will accept every plugin.3gx in this repository.
 
 Luma refuses a plugin whose target list does not contain the running game, or
-whose code does not match the checksum in its header. Run from anywhere:
+whose code does not match the checksum in its header. Released versions, 13.0 to
+13.5, also refuse format version 3 (error 0xd8e07403). Version 2 works in all. Run from anywhere:
 
     python3 tools/check_plugins.py
 """
@@ -15,8 +16,8 @@ ROOT = Path(__file__).resolve().parent.parent
 
 def check(path):
     data = path.read_bytes()
-    if data[:8] != b"3GX$0003":
-        return "", ["not a 3GX version 3 file"]
+    if data[:8] != b"3GX$0002":
+        return "", ["not a 3GX version 2 file"]
 
     title_id = int(path.parent.name, 16) & 0xFFFFFFFF
     title_len, title_off = struct.unpack_from("<2I", data, 0x18)

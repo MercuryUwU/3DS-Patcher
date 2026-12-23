@@ -18,6 +18,8 @@ Back up your saves first.
 The app copies every patch, moves old patches for those games to `/3ds/usa60-backup`, turns the Plugin Loader on, turns on the speed boost if you have a New 3DS, and tells you if a downloaded game is missing the update its patch needs.
 
 **Always.**
+- You need Luma3DS 13.0 or newer. Hold Select while turning the 3DS on to see your version.
+- Got error `0xd8e07403` ("Outdated plugin loader")? You have the first version of these patches. Download the installer again and press A.
 - In Rosalina (L + Down + Select), set **Plugin Loader** to **Enabled**. The installer app does this for you.
 - Each folder in `luma/plugins/` must hold only one `.3gx` file. Luma loads the first one it finds.
 - Hold Select while turning the 3DS on and turn on **Enable game patching**. Sonic Generations and Project X Zone need it.
