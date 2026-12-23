@@ -26,7 +26,7 @@ NS = "_ZN18CTRPluginFramework"
 # 30 instead of its default 20.
 #
 # Left out because the normal value is not known or the patch changes code:
-# Ocarina of Time, Puzzle & Dragons Z, Alpha Sapphire.
+# Ocarina of Time, Alpha Sapphire. Puzzle & Dragons Z has its own code, puzzle.c.
 NORMAL = {
     "000400000017BA00": [(0x080002B8, 4, 0x1E)],
     "00040000000CF500": [(0x080D82CC, 4, 2)],
@@ -63,6 +63,8 @@ FAST = {
 START_NORMAL = {
     "0004000000125500",  # Majora's Mask 3D
     "0004000000061300",  # Tales of the Abyss
+    "00040000000A0500",  # Fire Emblem Awakening
+    "0004000000179800",  # Fire Emblem Fates
     "00040000000C8C00",  # Sonic Lost World
     "000400000016ED00",  # Final Fantasy Explorers
     "000400000018F100",  # Dragon Quest VIII
@@ -75,6 +77,9 @@ START_NORMAL = {
     "00040000000CF500",  # Dragon Quest Monsters 2
     "000400000017D500",  # Hyrule Warriors Legends
 }
+
+# Puzzle & Dragons Z + Mario: only its overworld runs too fast at 60.
+PUZZLE = "0004000000137700"
 
 # Luigi's Mansion: its cutscenes run too fast at 60. This word is 0 in them.
 CUTSCENE = {"00040000001D1900": 0x0049416C}
@@ -194,6 +199,14 @@ __attribute__((naked)) void Apply60(void)
     })
 
 
+def compile_puzzle(title, start, apply60, symbols):
+    return compile_code(f'#include "{HERE / "puzzle.c"}"\n', start, {
+        "IsKeysPressed": symbols[NS + "10Controller13IsKeysPressedEm"],
+        "IsValidAddress": symbols[NS + "11ProcessImpl14IsValidAddressEm"],
+        "PatchGame": symbols[NS + "7Process5PatchEmmPv"],
+    })
+
+
 def compile_codepatch(title, start, apply60, symbols):
     places = "".join("{%s}," % ",".join(hex(v) for v in place) for place, _ in NEW[title])
     edits = [(i, word, value) for i, (_, new) in enumerate(NEW[title]) for word, value in new.items()]
@@ -281,10 +294,10 @@ def main():
         title = path.parent.name
         if title in NEW:
             continue
-        if title not in NORMAL:
+        if title != PUZZLE and title not in NORMAL:
             print(f"no switch  {title}")
             continue
-        path.write_bytes(add_code(title, remove_code(path.read_bytes()), compile_switch))
+        path.write_bytes(add_code(title, remove_code(path.read_bytes()), compile_puzzle if title == PUZZLE else compile_switch))
         print(f"added      {title}")
 
 

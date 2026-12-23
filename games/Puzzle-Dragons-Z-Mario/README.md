@@ -2,7 +2,9 @@
 
 Title ID: `0004000000137700`
 
-**What to expect:** Dungeons normal, overworld fast.
+**What to expect:** Normal speed: 60 in dungeons, 30 in the overworld. New patch, not tried on a 3DS yet.
+
+**Glitchy?** Press **L + R + D-pad Down** in the game to go back to its normal frame rate. Press it again for 60 in dungeons.
 
 ## Install
 1. Back up your save.
