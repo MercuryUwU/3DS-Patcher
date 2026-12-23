@@ -58,8 +58,6 @@ No patch can make the 3DS faster. A heavy game still drops below 60 in busy scen
 | [Sonic Generations](games/Sonic-Generations/) | `0004000000062300` | Should be normal speed (`code.ips`) | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Sonic-Generations/Sonic-Generations.zip) |
 | [Project X Zone](games/Project-X-Zone/) | `00040000000C6400` | Should be normal speed (`code.ips`) | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Project-X-Zone/Project-X-Zone.zip) |
 
-New Super Mario Bros. 2 Gold already runs at 60, so it has no patch. If you have the old one, delete `luma/plugins/0004000000137E00/`.
-
 ## Optional games
 The installer app leaves these out. Ocarina of Time is risky, and the rest were only sold in Japan.
 
