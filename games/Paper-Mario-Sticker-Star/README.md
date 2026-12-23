@@ -2,7 +2,7 @@
 
 Title ID: `00040000000A5E00`
 
-**What to expect:** Starts at its normal speed. At 60: probably double speed. New, not tried on a 3DS yet.
+**What to expect:** Starts at its normal speed. At 60: double speed, with a little static now and then.
 
 **Want 60?** Press **L + R + D-pad Down** in the game to turn 60 FPS on. Press it again to go back. It starts off because this game runs too fast at 60.
 
