@@ -63,8 +63,6 @@ FAST = {
 START_NORMAL = {
     "0004000000125500",  # Majora's Mask 3D
     "0004000000061300",  # Tales of the Abyss
-    "00040000000A0500",  # Fire Emblem Awakening
-    "0004000000179800",  # Fire Emblem Fates
     "00040000000C8C00",  # Sonic Lost World
     "000400000016ED00",  # Final Fantasy Explorers
     "000400000018F100",  # Dragon Quest VIII

@@ -2,9 +2,9 @@
 
 Title ID: `00040000000A0500`
 
-**What to expect:** Starts at its normal speed. At 60: fast, 55 to 60 with drops to 42.
+**What to expect:** Should be normal speed, 55 to 60 with drops to 42. Hold R for 30.
 
-**Want 60?** Press **L + R + D-pad Down** in the game to turn 60 FPS on. Press it again to go back. It starts off because this game runs too fast at 60.
+**Too fast or glitchy?** Press **L + R + D-pad Down** in the game to go back to its normal frame rate. Press it again for 60.
 
 ## Install
 1. Back up your save.
