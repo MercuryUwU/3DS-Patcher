@@ -125,6 +125,22 @@ static bool clearOtherPlugins(const char *dir, const char *id)
 	}
 }
 
+// The Super Mario 3D Land patch that this app used to install made the game run
+// at double speed. Only that plugin is moved away.
+static bool removeOldMarioPlugin(void)
+{
+	const char *id = "0004000000054000";
+	const char *path = "sdmc:/luma/plugins/0004000000054000/plugin.3gx";
+	static const char ours[] = "Auto 60 FPS";
+	size_t size;
+	char *data = readFile(path, &size);
+	bool found = false;
+	for (size_t i = 0; data && !found && i + sizeof(ours) <= size && i < 0x400; i++)
+		found = memcmp(data + i, ours, sizeof(ours) - 1) == 0;
+	free(data);
+	return !found || backUp(path, id, "plugin.3gx");
+}
+
 static bool installGame(const Game *g)
 {
 	const char *file = g->plugin ? "plugin.3gx" : "code.ips";
@@ -285,6 +301,7 @@ static void install(void)
 		if (!ok) printf("\x1b[31mFailed: %s\x1b[0m\n", games[i].name);
 		gfxFlushBuffers();
 	}
+	if (!removeOldMarioPlugin()) printf("\x1b[31mFailed: remove Super Mario 3D Land\x1b[0m\n");
 	printf("%d of %d patches are in place.\n\n", done, gameCount);
 
 	int loader = enablePluginLoader();
@@ -318,7 +335,7 @@ int main(void)
 		printf("%d game patches in this app.\n\n", gameCount);
 		printf("Back up your saves first. The patches\nhave not been tested on every game.\n\n");
 		printf("Old patches for these games are moved to\n/3ds/usa60-backup, not deleted.\n\n");
-		printf("In a game, L + R + D-pad Down switches\nbetween 60 FPS and normal.\n\n");
+		printf("In a game, L + R + D-pad Down switches\nbetween 60 FPS and normal. Games that\nrun too fast at 60 start at normal.\n\n");
 		if (isNew) printf("Installing also turns on the New 3DS\nspeed boost for all games.\nY: turn the boost off\n\n");
 		printf("A: install     START: exit\n\n");
 	} else {

@@ -2,9 +2,9 @@
 
 Title ID: `00040000000CF500`
 
-**What to expect:** Fast.
+**What to expect:** Starts at its normal speed. At 60: fast.
 
-**Too fast or glitchy?** Press **L + R + D-pad Down** in the game to go back to its normal frame rate. Press it again for 60.
+**Want 60?** Press **L + R + D-pad Down** in the game to turn 60 FPS on. Press it again to go back. It starts off because this game runs too fast at 60.
 
 ## Install
 1. Back up your save.

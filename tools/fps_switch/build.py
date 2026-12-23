@@ -4,7 +4,7 @@ plugins for games without a published 60 FPS code (codepatch.c).
 
     DEVKITARM=/opt/devkitpro/devkitARM python3 tools/fps_switch/build.py
 
-Plugins that already have the switch are left alone. Run
+Can be run again on plugins that already have the switch. Run
 tools/check_plugins.py and tools/make_zips.py afterwards.
 """
 import os
@@ -41,7 +41,6 @@ NORMAL = {
     "0004000000125500": [(0x006A4A14, 1, 2)],
     "0004000000081E00": [(0x00947FC0, 2, 0x0101)],
     "00040000000C8C00": [(0x080003A0, 1, 1)],
-    "0004000000054000": [(0x1591621C, 1, 2)],
     "0004000000061300": [(0x0050B71C, 1, 2)],
     "0004000000167700": [(0x00601951, 1, 2)],
     "00040000001B2700": [(0x0086126D, 1, 2)],
@@ -57,6 +56,24 @@ NORMAL = {
 # Dragon Quest VIII.
 FAST = {
     "000400000018F100": [(0x082A6FDA, 2, 0)],
+}
+
+# Games whose movement is tied to the frame rate, so 60 FPS is about double speed.
+# They start at their normal frame rate, and the buttons turn 60 on.
+START_NORMAL = {
+    "0004000000125500",  # Majora's Mask 3D
+    "0004000000061300",  # Tales of the Abyss
+    "00040000000C8C00",  # Sonic Lost World
+    "000400000016ED00",  # Final Fantasy Explorers
+    "000400000018F100",  # Dragon Quest VIII
+    "00040000000BA800",  # Pokemon Mystery Dungeon Gates
+    "0004000000174600",  # Pokemon Super Mystery Dungeon
+    "00040000001CB100",  # Captain Toad
+    "000400000018EF00",  # Dragon Quest VII
+    "00040000000A5E00",  # Paper Mario Sticker Star
+    "0004000000074600",  # Dragon Quest Monsters Terry's Wonderland
+    "00040000000CF500",  # Dragon Quest Monsters 2
+    "000400000017D500",  # Hyrule Warriors Legends
 }
 
 # Luigi's Mansion: its cutscenes run too fast at 60. This word is 0 in them.
@@ -165,6 +182,7 @@ def compile_switch(title, start, apply60, symbols):
 {table("normal", NORMAL[title])}
 {table("fast", FAST.get(title, []))}
 const u32 cutsceneAddress = {CUTSCENE.get(title, 0):#x};
+const u32 startNormal = {int(title in START_NORMAL)};
 // Runs the two instructions that the jump replaced, then the rest of Apply60.
 __attribute__((naked)) void Apply60(void)
 {{
@@ -186,6 +204,7 @@ const Place places[] = {{{places}}};
 const u32 placeCount = {len(NEW[title])};
 const Edit edits[] = {{{rows}}};
 const u32 editCount = {len(edits)};
+const u32 startNormal = {int(title in START_NORMAL)};
 u32 found[{len(NEW[title])}];
 u32 normal[{len(edits)}];
 """, start, {
@@ -195,6 +214,23 @@ u32 normal[{len(edits)}];
     })
 
 
+def remove_code(data):
+    """Undo add_code, except that the zeroed memory stays part of the file."""
+    code_off, _, _, code, ro, rw, bss = struct.unpack_from("<7I", data, 0x58)
+    at = read_symbols(data)[NS + "L7Apply60Ev"] - BASE + code_off
+    jump, start = struct.unpack_from("<2I", data, at)
+    if jump != JUMP:
+        return data
+    assert bss == 0
+    begin, end = start - BASE + code_off, code_off + code + ro + rw
+    out = bytearray(data[:begin] + data[end:])
+    out[at:at + 8] = PROLOGUE
+    struct.pack_into("<I", out, 0x6C, rw - (end - begin))
+    table, names = struct.unpack_from("<2I", data, 0x8C)
+    struct.pack_into("<2I", out, 0x8C, table - (end - begin), names - (end - begin))
+    return bytes(out)
+
+
 def add_code(title, data, compile_it):
     """Make the plugin run the compiled code instead of Apply60."""
     code_off, ro_off, data_off, code, ro, rw, bss = struct.unpack_from("<7I", data, 0x58)
@@ -202,8 +238,7 @@ def add_code(title, data, compile_it):
     symbols = read_symbols(data)
     apply60 = symbols[NS + "L7Apply60Ev"]
     at = apply60 - BASE + code_off
-    if data[at:at + 8] != PROLOGUE:
-        return None
+    assert data[at:at + 8] == PROLOGUE
 
     # The new code goes after the zeroed memory, so that memory becomes part of the file.
     start = BASE + code + ro + rw + bss
@@ -249,10 +284,8 @@ def main():
         if title not in NORMAL:
             print(f"no switch  {title}")
             continue
-        new = add_code(title, path.read_bytes(), compile_switch)
-        if new:
-            path.write_bytes(new)
-        print(f"{'added     ' if new else 'has it    '} {title}")
+        path.write_bytes(add_code(title, remove_code(path.read_bytes()), compile_switch))
+        print(f"added      {title}")
 
 
 if __name__ == "__main__":

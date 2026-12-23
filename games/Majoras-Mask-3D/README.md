@@ -2,9 +2,9 @@
 
 Title ID: `0004000000125500`
 
-**What to expect:** Double speed, often drops to 30. Starts after about 10 seconds.
+**What to expect:** Starts at its normal speed. At 60: double speed, often drops to 30.
 
-**Too fast or glitchy?** Press **L + R + D-pad Down** in the game to go back to its normal frame rate. Press it again for 60.
+**Want 60?** Press **L + R + D-pad Down** in the game to turn 60 FPS on. It can take about 10 seconds. Press it again to go back. It starts off because this game runs too fast at 60.
 
 ## Install
 1. Back up your save.

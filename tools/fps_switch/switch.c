@@ -2,6 +2,7 @@
 // frame instead of its own Apply60 function.
 //
 // L + R + D-pad Down switches between 60 FPS and the game's normal frame rate.
+// Games that run too fast at 60 start at normal.
 #include <stdint.h>
 
 typedef uint32_t u32;
@@ -22,11 +23,12 @@ extern const Write normalWrites[];
 extern const u32 normalWriteCount;
 extern const Write fastWrites[]; // extra 60 FPS writes that Apply60 does not do
 extern const u32 fastWriteCount;
+extern const u32 startNormal;     // 1 if the game starts at its normal frame rate
 extern const u32 cutsceneAddress; // 0, or a word that is 0 during cutscenes
 
 #define COMBO ((1u << 9) | (1u << 8) | (1u << 7)) // L + R + D-pad Down
 
-static u32 useNormal = 0;
+static u32 switched = 0; // how often the buttons were pressed
 
 static void writeAll(const Write *w, u32 count)
 {
@@ -41,7 +43,9 @@ static void writeAll(const Write *w, u32 count)
 
 __attribute__((section(".text.first"))) void run(void)
 {
-	if (IsKeysPressed(COMBO)) useNormal ^= 1;
+	if (IsKeysPressed(COMBO)) switched++;
+	u32 useNormal = (switched ^ startNormal) & 1;
+	if (useNormal && !switched) return; // the game has not been changed yet
 
 	int cutscene = cutsceneAddress && IsValidAddress(cutsceneAddress) && *(volatile u32 *)cutsceneAddress == 0;
 	if (useNormal || cutscene) {

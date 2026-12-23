@@ -2,9 +2,9 @@
 
 Title ID: `000400000017D500`
 
-**What to expect:** Double speed, unstable.
+**What to expect:** Starts at its normal speed. At 60: double speed, unstable.
 
-**Too fast or glitchy?** Press **L + R + D-pad Down** in the game to go back to its normal frame rate. Press it again for 60.
+**Want 60?** Press **L + R + D-pad Down** in the game to turn 60 FPS on. Press it again to go back. It starts off because this game runs too fast at 60.
 
 ## Install
 1. Back up your save.
