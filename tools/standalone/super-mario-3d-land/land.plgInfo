@@ -1,0 +1,21 @@
+Author: mercuryuwu
+
+Version:
+    Major: 0
+    Minor: 6
+    Revision: 0
+
+Targets:
+    - 0x00054000
+
+Title: 3D Land smooth 60 test 7
+
+Summary: 60 pictures per second at normal speed
+
+Description: Uses the 3DNewLand patch by AlonBorodAHub.
+
+Compatibility: Console
+
+MemorySize: 2MiB
+
+EventsSelfManaged: true

@@ -1,0 +1,21 @@
+Author: mercuryuwu
+
+Version:
+    Major: 0
+    Minor: 6
+    Revision: 0
+
+Targets:
+    - 0x00167700
+
+Title: Yo-kai Watch 1 60 camera
+
+Summary: 60 pictures per second with a camera that follows you
+
+Description: Repairs the walking camera, which stands still at 60.
+
+Compatibility: Console
+
+MemorySize: 2MiB
+
+EventsSelfManaged: true

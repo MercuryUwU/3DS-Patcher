@@ -2,9 +2,9 @@
 
 Title ID: `0004000000167700`
 
-**What to expect:** Some glitches or tearing. The map may not follow you.
+**What to expect:** Normal speed. The camera follows you. Works well on a New 2DS XL.
 
-**Too fast or glitchy?** Press **L + R + D-pad Down** in the game to go back to its normal frame rate. Press it again for 60.
+This plugin has no menu and no buttons to switch 60 off.
 
 ## Install
 1. Back up your save.
