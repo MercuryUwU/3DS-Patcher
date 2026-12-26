@@ -1,5 +1,7 @@
 # 3DS Patcher
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/mercuryuwu)
+
 Mercury 3DS 60 FPS patches for USA games on their last update. 60 FPS turns on by itself when the game starts: no cheat menu, no FPS counter. Games that would run too fast at 60 start at their normal speed instead, and you can turn 60 on with buttons.
 
 ## Install
