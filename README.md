@@ -68,16 +68,16 @@ No patch can make the 3DS faster. A heavy game still drops below 60 in busy scen
 | [Dragon Quest VII](games/Dragon-Quest-VII/) | `000400000018EF00` | Starts at its normal speed. At 60: probably double speed. New, not tried on a 3DS yet | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Dragon-Quest-VII/Dragon-Quest-VII.zip) |
 | [Paper Mario: Sticker Star](games/Paper-Mario-Sticker-Star/) | `00040000000A5E00` | Starts at its normal speed. At 60: double speed, with a little static now and then | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Paper-Mario-Sticker-Star/Paper-Mario-Sticker-Star.zip) |
 | [Pokemon Super Mystery Dungeon](games/Pokemon-Super-Mystery-Dungeon/) | `0004000000174600` | Starts at its normal speed. At 60: probably double speed. New, not tried on a 3DS yet. Made for the game without its update; with the update it may change nothing | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Pokemon-Super-Mystery-Dungeon/Pokemon-Super-Mystery-Dungeon.zip) |
+| [Ocarina of Time 3D](games/Ocarina-of-Time-3D/) | `0004000000033500` | Risky. The code's region is not known. It can freeze the game or damage a save. Starts after about 10 seconds | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Ocarina-of-Time-3D/Ocarina-of-Time-3D.zip) |
+| [Hyrule Warriors Legends v1.6 (Japanese copy)](games/Hyrule-Warriors-Legends/) | `000400000017D500` | Starts at its normal speed. At 60: double speed, unstable | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Hyrule-Warriors-Legends/Hyrule-Warriors-Legends.zip) |
 
 ## Optional games
-The installer app leaves these out. Ocarina of Time is risky. Hyrule Warriors Legends patch is for the Japanese copy. Terry's Wonderland, Dragon Quest Monsters 2 and Yo-kai Watch Busters 2 were only sold in Japan, with English fan patches.
+The installer app leaves these out. They were only sold in Japan, with English fan patches.
 
 | Game | Title ID | What to expect | Download |
 |---|---|---|---|
-| [Ocarina of Time 3D](games/Ocarina-of-Time-3D/) | `0004000000033500` | Risky. The code's region is not known. It can freeze the game or damage a save. Starts after about 10 seconds | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Ocarina-of-Time-3D/Ocarina-of-Time-3D.zip) |
 | [Dragon Quest Monsters Terry's Wonderland (English, v1.1)](games/Dragon-Quest-Monsters-Terrys-Wonderland/) | `0004000000074600` | Starts at its normal speed. At 60: fast | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Dragon-Quest-Monsters-Terrys-Wonderland/Dragon-Quest-Monsters-Terrys-Wonderland.zip) |
 | [Dragon Quest Monsters 2 (English, v1.0)](games/Dragon-Quest-Monsters-2/) | `00040000000CF500` | Starts at its normal speed. At 60: fast | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Dragon-Quest-Monsters-2/Dragon-Quest-Monsters-2.zip) |
-| [Hyrule Warriors Legends v1.6 (Japanese copy)](games/Hyrule-Warriors-Legends/) | `000400000017D500` | Starts at its normal speed. At 60: double speed, unstable | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Hyrule-Warriors-Legends/Hyrule-Warriors-Legends.zip) |
 | [Yo-kai Watch Busters 2 Sword v1.5](games/Yo-kai-Watch-Busters-2-Sword/) | `00040000001C9400` | Replaces the English mod loader, so the game goes back to Japanese. To keep English, use the cheat file in `patches/00040000001C9400/` instead | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Yo-kai-Watch-Busters-2-Sword/Yo-kai-Watch-Busters-2-Sword.zip) |
 
 ## Notes
