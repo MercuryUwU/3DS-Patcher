@@ -125,24 +125,17 @@ static bool clearOtherPlugins(const char *dir, const char *id)
 	}
 }
 
-// The Super Mario 3D Land patch that this app used to install made the game run
-// at double speed. Only that plugin is moved away, and the one that was used to
-// save the game's code.
-static bool removeOldMarioPlugin(void)
+// The smooth motion test for Sticker Star stays where it is.
+static bool hasSmoothTest(const char *path)
 {
-	const char *id = "0004000000054000";
-	const char *path = "sdmc:/luma/plugins/0004000000054000/plugin.3gx";
-	static const char *const ours[] = { "Auto 60 FPS", "Save game code" };
+	static const char mark[] = "Smooth motion test";
 	size_t size;
 	char *data = readFile(path, &size);
 	bool found = false;
-	for (size_t n = 0; n < sizeof(ours) / sizeof(ours[0]); n++) {
-		size_t length = strlen(ours[n]);
-		for (size_t i = 0; data && !found && i + length <= size && i < 0x400; i++)
-			found = memcmp(data + i, ours[n], length) == 0;
-	}
+	for (size_t i = 0; data && !found && i + sizeof(mark) <= size; i++)
+		found = memcmp(data + i, mark, sizeof(mark) - 1) == 0;
 	free(data);
-	return !found || backUp(path, id, "plugin.3gx");
+	return found;
 }
 
 static bool installGame(const Game *g)
@@ -153,6 +146,8 @@ static bool installGame(const Game *g)
 	snprintf(dir, sizeof(dir), "sdmc:/luma/%s/%s", g->plugin ? "plugins" : "titles", g->id);
 	snprintf(dest, sizeof(dest), "%s/%s", dir, file);
 	snprintf(temp, sizeof(temp), "%s/usa60.tmp", dir);
+
+	if (hasSmoothTest(dest)) return true;
 
 	size_t size;
 	void *data = readFile(source, &size);
@@ -305,7 +300,6 @@ static void install(void)
 		if (!ok) printf("\x1b[31mFailed: %s\x1b[0m\n", games[i].name);
 		gfxFlushBuffers();
 	}
-	if (!removeOldMarioPlugin()) printf("\x1b[31mFailed: remove Super Mario 3D Land\x1b[0m\n");
 	printf("%d of %d patches are in place.\n\n", done, gameCount);
 
 	int loader = enablePluginLoader();
@@ -351,7 +345,7 @@ int main(void)
 	bool isNew = false;
 	APT_CheckNew3DS(&isNew);
 
-	printf("USA auto 60 FPS installer\n\n");
+	printf("USA auto 60 FPS installer, 25 December B\n\n");
 	bool ready = R_SUCCEEDED(romfsInit()) && loadGames();
 	if (ready) {
 		printf("%d game patches in this app.\n\n", gameCount);

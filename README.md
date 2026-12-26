@@ -7,7 +7,7 @@ Back up your saves first.
 
 **One game.** Click **Download** next to the game in the tables below, unzip it, and copy the `luma/` folder to the root of your SD card. Choose merge and replace. Each game's folder has its own steps.
 
-**All 29 USA games at once.** Use the installer app. It is a small 3DS program that puts every patch on your SD card for you:
+**All 30 USA games at once.** Use the installer app. It is a small 3DS program that puts every patch on your SD card for you:
 1. [Download usa-auto60-installer.3dsx](https://github.com/MercuryUwU/3DS-Patcher/raw/main/usa-auto60-installer.3dsx) on your computer. If it asks, sign in to GitHub first.
 2. Turn the 3DS off, put its SD card in the computer and copy the file into the folder named `3ds`. Make that folder if it is not there. You can also leave the card in and send the file to `/3ds/` over Wi-Fi with a 3DS app such as 3dsDL.
 3. Put the SD card back, turn the 3DS on, and open the Homebrew Launcher.
@@ -25,9 +25,9 @@ The app copies every patch, moves old patches for those games to `/3ds/usa60-bac
 - Hold Select while turning the 3DS on and turn on **Enable game patching**. Sonic Generations and Project X Zone need it.
 - New 3DS only: hold Select while turning the 3DS on and set **New 3DS CPU** to **Clock+L2**. Without it most of these games cannot reach 60. The installer app does this for you. It applies to every game, so if another game acts up, press Y in the app to turn it off.
 
-**Switch between 60 and normal.** Press **L + R + D-pad Down** in the game. Use it if a game is too fast or glitchy, or to turn 60 on in a game marked "Starts at its normal speed". This works in every game except Alpha Sapphire, Ocarina of Time, Sonic Generations and Project X Zone.
+**Switch between 60 and normal.** Press **L + R + D-pad Down** in the game. Use it if a game is too fast or glitchy, or to turn 60 on in a game marked "Starts at its normal speed". This works in every game except Yo-kai Watch 1, Super Mario 3D Land, Alpha Sapphire, Ocarina of Time, Sonic Generations and Project X Zone.
 
-**Did it work?** The screen flashes for a moment when a plugin loads. Then press Select in the game: a menu named "Auto 60 FPS" opens. If it opens but the game is still at 30, your game version does not match the patch.
+**Did it work?** The screen flashes for a moment when a plugin loads. Then press Select in the game: a menu named "Auto 60 FPS" opens. Yo-kai Watch 1 and Super Mario 3D Land have no menu. If it opens but the game is still at 30, your game version does not match the patch.
 
 **Game crashes?** Delete that game's folder in `luma/plugins/` or `luma/titles/`. The game goes back to normal and your save stays.
 
@@ -41,7 +41,8 @@ No patch can make the 3DS faster. A heavy game still drops below 60 in busy scen
 | [Pokemon Alpha Sapphire v1.4](games/Pokemon-Alpha-Sapphire/) | `000400000011C500` | Normal speed | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Pokemon-Alpha-Sapphire/Pokemon-Alpha-Sapphire.zip) |
 | [Yo-kai Watch Blasters White v2.4](games/Yo-kai-Watch-Blasters-White/) | `00040000001CEF00` | Normal speed | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Yo-kai-Watch-Blasters-White/Yo-kai-Watch-Blasters-White.zip) |
 | [Yo-kai Watch Blasters Red v2.4](games/Yo-kai-Watch-Blasters-Red/) | `00040000001CEB00` | Normal speed | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Yo-kai-Watch-Blasters-Red/Yo-kai-Watch-Blasters-Red.zip) |
-| [Yo-kai Watch 1 v1.2](games/Yo-kai-Watch-1/) | `0004000000167700` | Some glitches or tearing. The map may not follow you | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Yo-kai-Watch-1/Yo-kai-Watch-1.zip) |
+| [Yo-kai Watch 1 v1.2](games/Yo-kai-Watch-1/) | `0004000000167700` | Normal speed. The camera follows you. Works well on a New 2DS XL | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Yo-kai-Watch-1/Yo-kai-Watch-1.zip) |
+| [Super Mario 3D Land](games/Super-Mario-3D-Land/) | `0004000000054000` | Normal speed. On a New 2DS XL: 60 in small areas, about 30 on big maps | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Super-Mario-3D-Land/Super-Mario-3D-Land.zip) |
 | [Yo-kai Watch 2 Psychic Specters](games/Yo-kai-Watch-2-Psychic-Specters/) | `00040000001B2700` | Speed not confirmed | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Yo-kai-Watch-2-Psychic-Specters/Yo-kai-Watch-2-Psychic-Specters.zip) |
 | [Yo-kai Watch 3](games/Yo-kai-Watch-3/) | `00040000001D6700` | Code made for v1.2, not checked on v1.3 | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Yo-kai-Watch-3/Yo-kai-Watch-3.zip) |
 | [Mario & Luigi Paper Jam](games/Mario-Luigi-Paper-Jam/) | `0004000000132700` | World 60, battles stay 30 | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Mario-Luigi-Paper-Jam/Mario-Luigi-Paper-Jam.zip) |
