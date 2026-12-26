@@ -70,7 +70,10 @@ No patch can make the 3DS faster. A heavy game still drops below 60 in busy scen
 | [Pokemon Super Mystery Dungeon](games/Pokemon-Super-Mystery-Dungeon/) | `0004000000174600` | Starts at its normal speed. At 60: probably double speed. New, not tried on a 3DS yet. Made for the game without its update; with the update it may change nothing | [Download](https://github.com/MercuryUwU/3DS-Patcher/raw/main/games/Pokemon-Super-Mystery-Dungeon/Pokemon-Super-Mystery-Dungeon.zip) |
 
 ## Optional games
-The installer app leaves these out. Ocarina of Time is risky, and the rest were only sold in Japan.
+The installer app leaves these out.
+- Ocarina of Time is risky.
+- Hyrule Warriors Legends was sold in the USA too, but this patch is only for a Japanese copy.
+- The two Dragon Quest Monsters games and Yo-kai Watch Busters 2 were only sold in Japan.
 
 | Game | Title ID | What to expect | Download |
 |---|---|---|---|
