@@ -345,7 +345,7 @@ int main(void)
 	bool isNew = false;
 	APT_CheckNew3DS(&isNew);
 
-	printf("USA auto 60 FPS installer, 25 December B\n\n");
+	printf("USA auto 60 FPS installer, 29 December\n\n");
 	bool ready = R_SUCCEEDED(romfsInit()) && loadGames();
 	if (ready) {
 		printf("%d game patches in this app.\n\n", gameCount);

@@ -2,7 +2,7 @@
 
 Title ID: `0004000000167700`
 
-**What to expect:** Normal speed. The camera follows you. Works well on a New 2DS XL.
+**What to expect:** Normal speed. The camera follows you. Story scenes and movies keep their original 30.
 
 This plugin has no menu and no buttons to switch 60 off.
 
